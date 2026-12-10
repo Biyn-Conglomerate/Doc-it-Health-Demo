@@ -1,0 +1,133 @@
+{
+  "filters": {
+    "101": [
+      {
+        "name": "fromDate",
+        "label": "From Date",
+        "placeholder": "From Date",
+        "controlType": "datepicker",
+        "defaultValue": "2026-12-01",
+        "searchUrl": "/opdReport",
+        "isDependent": false,
+        "childs": [],
+        "parents": []
+      },
+      {
+        "name": "toDate",
+        "label": "To Date",
+        "placeholder": "To Date",
+        "controlType": "datepicker",
+        "defaultValue": "2026-12-11",
+        "searchUrl": "/opdReport",
+        "isDependent": false,
+        "childs": [],
+        "parents": []
+      },
+      {
+        "name": "department",
+        "label": "Department",
+        "placeholder": "Select Department",
+        "controlType": "dropdown",
+        "url": "/masters/departments/dropdown",
+        "defaultValue": null,
+        "searchUrl": "/opdReport",
+        "isDependent": false,
+        "childs": [],
+        "parents": []
+      }
+    ],
+    "102": [
+      {
+        "name": "fromDate",
+        "label": "From Date",
+        "placeholder": "From Date",
+        "controlType": "datepicker",
+        "defaultValue": "2026-12-01",
+        "searchUrl": "/appointmentReport",
+        "isDependent": false,
+        "childs": [],
+        "parents": []
+      },
+      {
+        "name": "toDate",
+        "label": "To Date",
+        "placeholder": "To Date",
+        "controlType": "datepicker",
+        "defaultValue": "2026-12-11",
+        "searchUrl": "/appointmentReport",
+        "isDependent": false,
+        "childs": [],
+        "parents": []
+      },
+      {
+        "name": "department",
+        "label": "Department",
+        "placeholder": "Select Department",
+        "controlType": "dropdown",
+        "url": "/masters/departments/dropdown",
+        "defaultValue": null,
+        "searchUrl": "/appointmentReport",
+        "isDependent": false,
+        "childs": [],
+        "parents": []
+      }
+    ],
+    "103": [
+      {
+        "name": "fromDate",
+        "label": "From Date",
+        "placeholder": "From Date",
+        "controlType": "datepicker",
+        "defaultValue": "2026-12-01",
+        "searchUrl": "/revenueReport",
+        "isDependent": false,
+        "childs": [],
+        "parents": []
+      },
+      {
+        "name": "toDate",
+        "label": "To Date",
+        "placeholder": "To Date",
+        "controlType": "datepicker",
+        "defaultValue": "2026-12-11",
+        "searchUrl": "/revenueReport",
+        "isDependent": false,
+        "childs": [],
+        "parents": []
+      },
+      {
+        "name": "paymentType",
+        "label": "Payment Mode",
+        "placeholder": "Select Payment Mode",
+        "controlType": "dropdown",
+        "url": "/masters/paymentType/dropdown",
+        "defaultValue": null,
+        "searchUrl": "/revenueReport",
+        "isDependent": false,
+        "childs": [],
+        "parents": []
+      }
+    ]
+  },
+  "datasets": {
+    "opdReport": [
+      { "Visit No": "VST-2026-001", "Visit Date": "2026-12-10", "UHID": "UHID-1001", "Patient Name": "Rohan Deshmukh", "Department": "Cardiology", "Doctor": "Dr. Aisha Sharma", "Visit Type": "OPD Consultation", "Status": "Confirmed" },
+      { "Visit No": "VST-2026-002", "Visit Date": "2026-12-10", "UHID": "UHID-1002", "Patient Name": "Ananya Iyer", "Department": "Orthopedics", "Doctor": "Dr. Vikram Patel", "Visit Type": "Follow-Up Visit", "Status": "Ongoing" },
+      { "Visit No": "VST-2026-003", "Visit Date": "2026-12-10", "UHID": "UHID-1003", "Patient Name": "Karan Malhotra", "Department": "Pediatrics", "Doctor": "Dr. Meera Nair", "Visit Type": "OPD Consultation", "Status": "Confirmed" },
+      { "Visit No": "VST-2026-004", "Visit Date": "2026-12-10", "UHID": "UHID-1004", "Patient Name": "Sneha Joshi", "Department": "Dermatology", "Doctor": "Dr. Priya Menon", "Visit Type": "OPD Consultation", "Status": "Completed" }
+    ],
+    "appointmentReport": [
+      { "Appointment Id": 101, "Date": "2026-12-10", "Time": "10:00 AM", "Patient Name": "Rohan Deshmukh", "Department": "Cardiology", "Doctor": "Dr. Aisha Sharma", "Status": "Confirmed" },
+      { "Appointment Id": 102, "Date": "2026-12-10", "Time": "10:30 AM", "Patient Name": "Ananya Iyer", "Department": "Orthopedics", "Doctor": "Dr. Vikram Patel", "Status": "Confirmed" },
+      { "Appointment Id": 103, "Date": "2026-12-10", "Time": "11:15 AM", "Patient Name": "Karan Malhotra", "Department": "Pediatrics", "Doctor": "Dr. Meera Nair", "Status": "Checked In" },
+      { "Appointment Id": 104, "Date": "2026-12-10", "Time": "12:00 PM", "Patient Name": "Sneha Joshi", "Department": "Dermatology", "Doctor": "Dr. Priya Menon", "Status": "Scheduled" },
+      { "Appointment Id": 105, "Date": "2026-12-10", "Time": "02:30 PM", "Patient Name": "Arjun Nair", "Department": "Cardiology", "Doctor": "Dr. Aisha Sharma", "Status": "Scheduled" }
+    ],
+    "revenueReport": [
+      { "Bill No": "BILL-2026-001", "Date": "2026-12-10", "UHID": "UHID-1001", "Patient Name": "Rohan Deshmukh", "Type": "OPD", "Payment Mode": "Cash", "Total": 1300, "Paid": 1300, "Balance": 0 },
+      { "Bill No": "BILL-2026-002", "Date": "2026-12-10", "UHID": "UHID-1002", "Patient Name": "Ananya Iyer", "Type": "OPD", "Payment Mode": "UPI", "Total": 630, "Paid": 300, "Balance": 330 },
+      { "Bill No": "BILL-IPD-001", "Date": "2026-12-09", "UHID": "UHID-1005", "Patient Name": "Arjun Nair", "Type": "IPD", "Payment Mode": "Insurance", "Total": 22500, "Paid": 14000, "Balance": 8500 },
+      { "Bill No": "BILL-IPD-002", "Date": "2026-12-10", "UHID": "UHID-1004", "Patient Name": "Sneha Joshi", "Type": "IPD", "Payment Mode": "Card", "Total": 2500, "Paid": 1000, "Balance": 1500 }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "appointments": 42,
+    "operations": 8,
+    "newPatient": 19,
+    "patientQueue": 11,
+    "earning": "148500"
+  },
+  "patientSurvey": [
+    { "name": "Jul", "New Patients": 48, "Old Patients": 74 },
+    { "name": "Aug", "New Patients": 62, "Old Patients": 81 },
+    { "name": "Sep", "New Patients": 55, "Old Patients": 89 },
+    { "name": "Oct", "New Patients": 71, "Old Patients": 95 },
+    { "name": "Nov", "New Patients": 68, "Old Patients": 102 },
+    { "name": "Dec", "New Patients": 84, "Old Patients": 110 }
+  ],
+  "doctorStatusList": [
+    { "name": "Dr. Aisha Sharma", "department": "Cardiology", "status": "available" },
+    { "name": "Dr. Vikram Patel", "department": "Orthopedics", "status": "available" },
+    { "name": "Dr. Meera Nair", "department": "Pediatrics", "status": "available" },
+    { "name": "Dr. Rajesh Kulkarni", "department": "General Medicine", "status": "absent" },
+    { "name": "Dr. Priya Menon", "department": "Dermatology", "status": "available" },
+    { "name": "Dr. Sanjay Verma", "department": "Neurology", "status": "absent" }
+  ],
+  "customerSatisfaction": [
+    { "type": "Excellent", "count": 48 },
+    { "type": "Good", "count": 32 },
+    { "type": "Average", "count": 12 },
+    { "type": "Poor", "count": 5 }
+  ]
+}

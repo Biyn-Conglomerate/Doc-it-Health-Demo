@@ -1,0 +1,369 @@
+{
+  "countries": [
+    { "id": 1, "Country Code": "IN", "Country Name": "India", "countryCode": "IN", "countryName": "India", "Active Status": true, "active": true },
+    { "id": 2, "Country Code": "US", "Country Name": "United States", "countryCode": "US", "countryName": "United States", "Active Status": true, "active": true },
+    { "id": 3, "Country Code": "GB", "Country Name": "United Kingdom", "countryCode": "GB", "countryName": "United Kingdom", "Active Status": true, "active": true }
+  ],
+  "state": [
+    { "id": 1, "State Code": "MH", "State Name": "Maharashtra", "Country": "India", "Active Status": true, "active": true },
+    { "id": 2, "State Code": "KA", "State Name": "Karnataka", "Country": "India", "Active Status": true, "active": true },
+    { "id": 3, "State Code": "KL", "State Name": "Kerala", "Country": "India", "Active Status": true, "active": true }
+  ],
+  "districts": [
+    { "id": 1, "District Code": "PUN", "District Name": "Pune", "State": "Maharashtra", "Active Status": true, "active": true },
+    { "id": 2, "District Code": "MUM", "District Name": "Mumbai", "State": "Maharashtra", "Active Status": true, "active": true },
+    { "id": 3, "District Code": "BLR", "District Name": "Bengaluru Urban", "State": "Karnataka", "Active Status": true, "active": true }
+  ],
+  "talukas": [
+    { "id": 1, "Taluka Code": "HAV", "Taluka Name": "Haveli", "District": "Pune", "Active Status": true, "active": true },
+    { "id": 2, "Taluka Code": "MUMC", "Taluka Name": "Mumbai City", "District": "Mumbai", "Active Status": true, "active": true }
+  ],
+  "cities": [
+    { "id": 1, "City Code": "PNQ", "City Name": "Pune", "Taluka": "Haveli", "Active Status": true, "active": true },
+    { "id": 2, "City Code": "BOM", "City Name": "Mumbai", "Taluka": "Mumbai City", "Active Status": true, "active": true },
+    { "id": 3, "City Code": "BLR", "City Name": "Bengaluru", "Taluka": "Bengaluru North", "Active Status": true, "active": true }
+  ],
+  "pinCode": [
+    { "id": 1, "Pin Code": "411001", "City": "Pune", "Active Status": true, "active": true },
+    { "id": 2, "Pin Code": "400001", "City": "Mumbai", "Active Status": true, "active": true },
+    { "id": 3, "Pin Code": "560001", "City": "Bengaluru", "Active Status": true, "active": true }
+  ],
+  "area": [
+    { "id": 1, "Area Name": "Shivajinagar", "Pin Code": "411001", "Active Status": true, "active": true },
+    { "id": 2, "Area Name": "Koregaon Park", "Pin Code": "411001", "Active Status": true, "active": true },
+    { "id": 3, "Area Name": "Fort", "Pin Code": "400001", "Active Status": true, "active": true }
+  ],
+  "cabins": [
+    { "id": 1, "Cabin Code": "CAB-101", "Cabin Name": "OPD Cabin 101", "Unit": "DocItHealth Main Hospital", "Active Status": true, "active": true },
+    { "id": 2, "Cabin Code": "CAB-102", "Cabin Name": "OPD Cabin 102", "Unit": "DocItHealth Main Hospital", "Active Status": true, "active": true },
+    { "id": 3, "Cabin Code": "CAB-103", "Cabin Name": "OPD Cabin 103", "Unit": "DocItHealth City Clinic", "Active Status": true, "active": true }
+  ],
+  "wards": [
+    { "id": 1, "Ward Code": "WRD-ICU", "Ward Name": "ICU Ward", "Floor": "1st Floor", "Unit": "DocItHealth Main Hospital", "Active Status": true, "active": true },
+    { "id": 2, "Ward Code": "WRD-GEN", "Ward Name": "General Ward A", "Floor": "2nd Floor", "Unit": "DocItHealth Main Hospital", "Active Status": true, "active": true },
+    { "id": 3, "Ward Code": "WRD-SEMI", "Ward Name": "Semi-Private Ward", "Floor": "3rd Floor", "Unit": "DocItHealth Main Hospital", "Active Status": true, "active": true },
+    { "id": 4, "Ward Code": "WRD-PVT", "Ward Name": "Private Suites", "Floor": "4th Floor", "Unit": "DocItHealth Main Hospital", "Active Status": true, "active": true }
+  ],
+  "rooms": [
+    { "id": 1, "Room Code": "RM-101", "Room Name": "ICU Room 1", "Ward": "ICU Ward", "Active Status": true, "active": true },
+    { "id": 2, "Room Code": "RM-201", "Room Name": "Room 201", "Ward": "General Ward A", "Active Status": true, "active": true },
+    { "id": 3, "Room Code": "RM-301", "Room Name": "Room 301", "Ward": "Semi-Private Ward", "Active Status": true, "active": true },
+    { "id": 4, "Room Code": "RM-401", "Room Name": "Suite 401", "Ward": "Private Suites", "Active Status": true, "active": true }
+  ],
+  "beds": [
+    { "id": 1, "Bed Code": "ICU-101", "Ward": "ICU Ward", "Room": "ICU Room 1", "Class": "ICU", "Active Status": true, "active": true },
+    { "id": 2, "Bed Code": "GEN-201", "Ward": "General Ward A", "Room": "Room 201", "Class": "General", "Active Status": true, "active": true },
+    { "id": 3, "Bed Code": "SEMI-301", "Ward": "Semi-Private Ward", "Room": "Room 301", "Class": "Semi-Private", "Active Status": true, "active": true },
+    { "id": 4, "Bed Code": "PVT-401", "Ward": "Private Suites", "Room": "Suite 401", "Class": "Private", "Active Status": true, "active": true }
+  ],
+  "genders": [
+    { "id": 1, "Gender Code": "M", "Gender Name": "Male", "Active Status": true, "active": true },
+    { "id": 2, "Gender Code": "F", "Gender Name": "Female", "Active Status": true, "active": true },
+    { "id": 3, "Gender Code": "O", "Gender Name": "Other", "Active Status": true, "active": true }
+  ],
+  "citizenidproofs": [
+    { "id": 1, "ID Proof": "Aadhaar Card", "Length": 12, "Active Status": true, "active": true },
+    { "id": 2, "ID Proof": "PAN Card", "Length": 10, "Active Status": true, "active": true },
+    { "id": 3, "ID Proof": "Passport", "Length": 8, "Active Status": true, "active": true }
+  ],
+  "patientCategory": [
+    { "id": 1, "Category Code": "SELF", "Category Name": "Self", "Active Status": true, "active": true },
+    { "id": 2, "Category Code": "INS", "Category Name": "Insurance", "Active Status": true, "active": true },
+    { "id": 3, "Category Code": "CORP", "Category Name": "Corporate", "Active Status": true, "active": true }
+  ],
+  "refertype": [
+    { "id": 1, "Refer Type": "Self", "Active Status": true, "active": true },
+    { "id": 2, "Refer Type": "Doctor", "Active Status": true, "active": true },
+    { "id": 3, "Refer Type": "Hospital", "Active Status": true, "active": true }
+  ],
+  "referraldoctors": [
+    { "id": 1, "Doctor Name": "Dr. Suresh Rao", "Mobile": "9820011223", "Active Status": true, "active": true },
+    { "id": 2, "Doctor Name": "Dr. Kavita Deshpande", "Mobile": "9820044556", "Active Status": true, "active": true }
+  ],
+  "appointmenttype": [
+    { "id": 1, "Appointment Type": "New Consultation", "Active Status": true, "active": true },
+    { "id": 2, "Appointment Type": "Follow-Up", "Active Status": true, "active": true },
+    { "id": 3, "Appointment Type": "Health Checkup", "Active Status": true, "active": true }
+  ],
+  "appointmentbooking": [
+    { "id": 1, "Booking Source": "Walk-In", "Active Status": true, "active": true },
+    { "id": 2, "Booking Source": "Phone", "Active Status": true, "active": true },
+    { "id": 3, "Booking Source": "Online Portal", "Active Status": true, "active": true }
+  ],
+  "dischargetypes": [
+    { "id": 1, "Discharge Type": "Normal Discharge", "Active Status": true, "active": true },
+    { "id": 2, "Discharge Type": "DAMA (Against Medical Advice)", "Active Status": true, "active": true },
+    { "id": 3, "Discharge Type": "Transfer to Higher Center", "Active Status": true, "active": true }
+  ],
+  "drug": [
+    { "id": 1, "Drug Code": "DRG-001", "Drug Name": "Paracetamol 500mg", "Type": "Tablet", "Active Status": true, "active": true },
+    { "id": 2, "Drug Code": "DRG-002", "Drug Name": "Amoxicillin 500mg", "Type": "Capsule", "Active Status": true, "active": true },
+    { "id": 3, "Drug Code": "DRG-003", "Drug Name": "Pantoprazole 40mg", "Type": "Tablet", "Active Status": true, "active": true }
+  ],
+  "complaints": [
+    { "id": 1, "Complaint": "Fever", "Active Status": true, "active": true },
+    { "id": 2, "Complaint": "Chest Pain", "Active Status": true, "active": true },
+    { "id": 3, "Complaint": "Headache", "Active Status": true, "active": true }
+  ],
+  "symptoms": [
+    { "id": 1, "Symptom": "Fatigue", "Active Status": true, "active": true },
+    { "id": 2, "Symptom": "Shortness of Breath", "Active Status": true, "active": true },
+    { "id": 3, "Symptom": "Nausea", "Active Status": true, "active": true }
+  ],
+  "allergy": [
+    { "id": 1, "Allergy": "Penicillin", "Active Status": true, "active": true },
+    { "id": 2, "Allergy": "Dust", "Active Status": true, "active": true },
+    { "id": 3, "Allergy": "Peanuts", "Active Status": true, "active": true }
+  ],
+  "icdCode": [
+    { "id": 1, "ICD Code": "J06.9", "Description": "Acute upper respiratory infection", "Active Status": true, "active": true },
+    { "id": 2, "ICD Code": "I10", "Description": "Essential hypertension", "Active Status": true, "active": true },
+    { "id": 3, "ICD Code": "E11.9", "Description": "Type 2 diabetes mellitus", "Active Status": true, "active": true }
+  ],
+  "vital": [
+    { "id": 1, "Vital Name": "Temperature", "Unit": "°F", "Normal Range": "97.0 - 99.0", "Active Status": true, "active": true },
+    { "id": 2, "Vital Name": "Pulse Rate", "Unit": "bpm", "Normal Range": "60 - 100", "Active Status": true, "active": true },
+    { "id": 3, "Vital Name": "SpO2", "Unit": "%", "Normal Range": "95 - 100", "Active Status": true, "active": true }
+  ],
+  "frequency": [
+    { "id": 1, "Frequency": "1-0-1", "Description": "Twice Daily", "Active Status": true, "active": true },
+    { "id": 2, "Frequency": "1-1-1", "Description": "Thrice Daily", "Active Status": true, "active": true },
+    { "id": 3, "Frequency": "0-0-1", "Description": "Once at Night", "Active Status": true, "active": true }
+  ],
+  "instructions": [
+    { "id": 1, "Instruction": "After Food", "Active Status": true, "active": true },
+    { "id": 2, "Instruction": "Before Food", "Active Status": true, "active": true },
+    { "id": 3, "Instruction": "At Bedtime", "Active Status": true, "active": true }
+  ],
+  "route": [
+    { "id": 1, "Route": "Oral", "Active Status": true, "active": true },
+    { "id": 2, "Route": "IV", "Active Status": true, "active": true },
+    { "id": 3, "Route": "IM", "Active Status": true, "active": true }
+  ],
+  "doctoradvice": [
+    { "id": 1, "Advice": "Take plenty of fluids and rest", "Active Status": true, "active": true },
+    { "id": 2, "Advice": "Review after 5 days with lab reports", "Active Status": true, "active": true }
+  ],
+  "tariffs": [
+    { "id": 1, "Tariff Code": "TRF-STD", "Tariff Name": "Hospital Standard", "Active Status": true, "active": true },
+    { "id": 2, "Tariff Code": "TRF-CORP", "Tariff Name": "Corporate Tariff", "Active Status": true, "active": true },
+    { "id": 3, "Tariff Code": "TRF-INS", "Tariff Name": "Insurance Tariff", "Active Status": true, "active": true }
+  ],
+  "classtype": [
+    { "id": 1, "Class Code": "GEN", "Class Name": "General", "Active Status": true, "active": true },
+    { "id": 2, "Class Code": "SEMI", "Class Name": "Semi-Private", "Active Status": true, "active": true },
+    { "id": 3, "Class Code": "PVT", "Class Name": "Private", "Active Status": true, "active": true },
+    { "id": 4, "Class Code": "ICU", "Class Name": "ICU", "Active Status": true, "active": true }
+  ],
+  "groups": [
+    { "id": 1, "Group Code": "GRP-CONS", "Group Name": "Consultation", "Active Status": true, "active": true },
+    { "id": 2, "Group Code": "GRP-PATH", "Group Name": "Pathology", "Active Status": true, "active": true },
+    { "id": 3, "Group Code": "GRP-RAD", "Group Name": "Radiology", "Active Status": true, "active": true }
+  ],
+  "subgroups": [
+    { "id": 1, "Sub Group": "OPD Consultation", "Group": "Consultation", "Active Status": true, "active": true },
+    { "id": 2, "Sub Group": "Hematology", "Group": "Pathology", "Active Status": true, "active": true },
+    { "id": 3, "Sub Group": "X-Ray", "Group": "Radiology", "Active Status": true, "active": true }
+  ],
+  "discountdetails": [
+    { "id": 1, "Discount Name": "Senior Citizen", "Percent": 15, "Active Status": true, "active": true },
+    { "id": 2, "Discount Name": "Staff Discount", "Percent": 25, "Active Status": true, "active": true }
+  ],
+  "services": [
+    { "id": 1, "Service Code": "SRV-001", "Service Name": "OPD Consultation - Cardiology", "Group": "Consultation", "Rate": 800, "Active Status": true, "active": true },
+    { "id": 2, "Service Code": "SRV-002", "Service Name": "12-Lead ECG", "Group": "Cardiology", "Rate": 500, "Active Status": true, "active": true },
+    { "id": 3, "Service Code": "SRV-003", "Service Name": "Complete Blood Count (CBC)", "Group": "Pathology", "Rate": 350, "Active Status": true, "active": true },
+    { "id": 4, "Service Code": "SRV-004", "Service Name": "Chest X-Ray PA View", "Group": "Radiology", "Rate": 600, "Active Status": true, "active": true }
+  ],
+  "roles": [
+    { "id": 1, "Role Name": "Admin", "Description": "Full system access", "Active Status": true, "active": true },
+    { "id": 2, "Role Name": "Doctor", "Description": "OPD/IPD EMR & Prescriptions", "Active Status": true, "active": true },
+    { "id": 3, "Role Name": "Nurse", "Description": "Vitals & Nursing Care", "Active Status": true, "active": true },
+    { "id": 4, "Role Name": "Billing", "Description": "OPD/IPD Billing & Settlement", "Active Status": true, "active": true }
+  ],
+  "employeetype": [
+    { "id": 1, "Employee Type": "Doctor", "Active Status": true, "active": true },
+    { "id": 2, "Employee Type": "Nurse", "Active Status": true, "active": true },
+    { "id": 3, "Employee Type": "Technician", "Active Status": true, "active": true },
+    { "id": 4, "Employee Type": "Admin Staff", "Active Status": true, "active": true }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "srNo": 1,
+      "Employee Code": "EMP-001",
+      "Employee Name": "Dr. Aisha Sharma",
+      "firstName": "Dr. Aisha",
+      "lastName": "Sharma",
+      "mobileNo": "9876500001",
+      "isAdmin": false,
+      "isClinical": true,
+      "units": ["DocItHealth Main Hospital"],
+      "departments": ["Cardiology"],
+      "gender": "Female",
+      "birthDate": "1986-04-12",
+      "address": "Koregaon Park",
+      "country": "India",
+      "state": "Maharashtra",
+      "district": "Pune",
+      "city": "Pune",
+      "area": "Koregaon Park",
+      "loginApplicable": true,
+      "doctorShareApplicable": true,
+      "concessionApplicable": false,
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 2,
+      "srNo": 2,
+      "Employee Code": "EMP-002",
+      "Employee Name": "Dr. Vikram Patel",
+      "firstName": "Dr. Vikram",
+      "lastName": "Patel",
+      "mobileNo": "9876500002",
+      "isAdmin": false,
+      "isClinical": true,
+      "units": ["DocItHealth Main Hospital"],
+      "departments": ["Orthopedics"],
+      "gender": "Male",
+      "birthDate": "1982-08-21",
+      "address": "Shivajinagar",
+      "country": "India",
+      "state": "Maharashtra",
+      "district": "Pune",
+      "city": "Pune",
+      "area": "Shivajinagar",
+      "loginApplicable": true,
+      "doctorShareApplicable": true,
+      "concessionApplicable": false,
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 3,
+      "srNo": 3,
+      "Employee Code": "EMP-003",
+      "Employee Name": "Nurse Sunita Patil",
+      "firstName": "Sunita",
+      "lastName": "Patil",
+      "mobileNo": "9876500003",
+      "isAdmin": false,
+      "isClinical": true,
+      "units": ["DocItHealth Main Hospital"],
+      "departments": ["General Medicine"],
+      "gender": "Female",
+      "birthDate": "1990-02-15",
+      "address": "Baner Road",
+      "country": "India",
+      "state": "Maharashtra",
+      "district": "Pune",
+      "city": "Pune",
+      "area": "Shivajinagar",
+      "loginApplicable": true,
+      "doctorShareApplicable": false,
+      "concessionApplicable": false,
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 4,
+      "srNo": 4,
+      "Employee Code": "EMP-004",
+      "Employee Name": "David Ninan",
+      "firstName": "David",
+      "lastName": "Ninan",
+      "mobileNo": "9876500004",
+      "isAdmin": true,
+      "isClinical": false,
+      "units": ["DocItHealth Main Hospital", "DocItHealth City Clinic"],
+      "departments": ["Cardiology", "General Medicine"],
+      "gender": "Male",
+      "birthDate": "1988-11-05",
+      "address": "MG Road",
+      "country": "India",
+      "state": "Maharashtra",
+      "district": "Pune",
+      "city": "Pune",
+      "area": "Shivajinagar",
+      "loginApplicable": true,
+      "doctorShareApplicable": false,
+      "concessionApplicable": true,
+      "Active Status": true,
+      "active": true
+    }
+  ],
+  "weekday": [
+    { "id": 1, "Day": "Monday", "Active Status": true, "active": true },
+    { "id": 2, "Day": "Tuesday", "Active Status": true, "active": true },
+    { "id": 3, "Day": "Wednesday", "Active Status": true, "active": true },
+    { "id": 4, "Day": "Thursday", "Active Status": true, "active": true },
+    { "id": 5, "Day": "Friday", "Active Status": true, "active": true },
+    { "id": 6, "Day": "Saturday", "Active Status": true, "active": true }
+  ],
+  "ottheater": [
+    { "id": 1, "OT Code": "OT-1", "OT Name": "Modular OT 1 (Cardiac)", "Active Status": true, "active": true },
+    { "id": 2, "OT Code": "OT-2", "OT Name": "Modular OT 2 (Ortho)", "Active Status": true, "active": true }
+  ],
+  "ottable": [
+    { "id": 1, "Table Code": "TBL-1", "Table Name": "Hydraulic OT Table 1", "OT": "Modular OT 1", "Active Status": true, "active": true },
+    { "id": 2, "Table Code": "TBL-2", "Table Name": "Ortho Traction Table 2", "OT": "Modular OT 2", "Active Status": true, "active": true }
+  ],
+  "anesthesia": [
+    { "id": 1, "Anesthesia Type": "General Anesthesia", "Active Status": true, "active": true },
+    { "id": 2, "Anesthesia Type": "Spinal Anesthesia", "Active Status": true, "active": true },
+    { "id": 3, "Anesthesia Type": "Local Anesthesia", "Active Status": true, "active": true }
+  ],
+  "proceduretype": [
+    { "id": 1, "Procedure Type": "Major Surgery", "Active Status": true, "active": true },
+    { "id": 2, "Procedure Type": "Minor Surgery", "Active Status": true, "active": true },
+    { "id": 3, "Procedure Type": "Day Care Procedure", "Active Status": true, "active": true }
+  ],
+  "operationstatus": [
+    { "id": 1, "Status": "Scheduled", "Active Status": true, "active": true },
+    { "id": 2, "Status": "In Progress", "Active Status": true, "active": true },
+    { "id": 3, "Status": "Completed", "Active Status": true, "active": true }
+  ],
+  "consent": [
+    { "id": 1, "Consent Title": "General Surgical Consent", "Department": "Surgery", "Active Status": true, "active": true },
+    { "id": 2, "Consent Title": "Anesthesia Consent", "Department": "Anesthesia", "Active Status": true, "active": true }
+  ],
+  "categories": [
+    { "id": 1, "Category Code": "CAT-HEM", "Category Name": "Hematology", "Active Status": true, "active": true },
+    { "id": 2, "Category Code": "CAT-BIO", "Category Name": "Biochemistry", "Active Status": true, "active": true },
+    { "id": 3, "Category Code": "CAT-MIC", "Category Name": "Microbiology", "Active Status": true, "active": true }
+  ],
+  "parameters": [
+    { "id": 1, "Parameter Name": "Hemoglobin", "Unit": "g/dL", "Reference Range": "12.0 - 16.0", "Active Status": true, "active": true },
+    { "id": 2, "Parameter Name": "WBC Count", "Unit": "/uL", "Reference Range": "4000 - 11000", "Active Status": true, "active": true },
+    { "id": 3, "Parameter Name": "Fasting Blood Sugar", "Unit": "mg/dL", "Reference Range": "70 - 100", "Active Status": true, "active": true }
+  ],
+  "parameterunit": [
+    { "id": 1, "Unit": "g/dL", "Active Status": true, "active": true },
+    { "id": 2, "Unit": "mg/dL", "Active Status": true, "active": true },
+    { "id": 3, "Unit": "/uL", "Active Status": true, "active": true }
+  ],
+  "templates": [
+    { "id": 1, "Template Name": "CBC Report Template", "Category": "Hematology", "Active Status": true, "active": true },
+    { "id": 2, "Template Name": "Chest X-Ray Normal Report", "Category": "Radiology", "Active Status": true, "active": true }
+  ],
+  "antibiotics": [
+    { "id": 1, "Antibiotic": "Amoxicillin", "Active Status": true, "active": true },
+    { "id": 2, "Antibiotic": "Azithromycin", "Active Status": true, "active": true },
+    { "id": 3, "Antibiotic": "Ciprofloxacin", "Active Status": true, "active": true }
+  ],
+  "machines": [
+    { "id": 1, "Machine Code": "MCH-01", "Machine Name": "Sysmex XN-1000 Hematology Analyzer", "Active Status": true, "active": true },
+    { "id": 2, "Machine Code": "MCH-02", "Machine Name": "Cobas c311 Chemistry Analyzer", "Active Status": true, "active": true }
+  ],
+  "modality": [
+    { "id": 1, "Modality Code": "XR", "Modality Name": "Digital X-Ray", "Active Status": true, "active": true },
+    { "id": 2, "Modality Code": "CT", "Modality Name": "CT Scan (64-Slice)", "Active Status": true, "active": true },
+    { "id": 3, "Modality Code": "MRI", "Modality Name": "MRI (1.5 Tesla)", "Active Status": true, "active": true }
+  ],
+  "tests": [
+    { "id": 1, "Test Code": "TST-CBC", "Test Name": "Complete Blood Count (CBC)", "Category": "Hematology", "Rate": 350, "Active Status": true, "active": true },
+    { "id": 2, "Test Code": "TST-LIP", "Test Name": "Lipid Profile", "Category": "Biochemistry", "Rate": 650, "Active Status": true, "active": true },
+    { "id": 3, "Test Code": "TST-CXR", "Test Name": "Chest X-Ray PA View", "Category": "Radiology", "Rate": 600, "Active Status": true, "active": true }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "userId": 1,
+    "username": "admin",
+    "password": "admin123",
+    "role": "Admin",
+    "fullName": "Dr. David Ninan",
+    "email": "admin@DocItHealth.demo",
+    "unitId": 1,
+    "unitName": "DocItHealth Main Hospital",
+    "units": [
+      { "id": 1, "value": 1, "label": "DocItHealth Main Hospital" },
+      { "id": 2, "value": 2, "label": "DocItHealth City Clinic" }
+    ]
+  },
+  {
+    "userId": 2,
+    "username": "doctor",
+    "password": "doc123",
+    "role": "Doctor",
+    "fullName": "Dr. Aisha Sharma",
+    "email": "aisha.sharma@DocItHealth.demo",
+    "unitId": 1,
+    "unitName": "DocItHealth Main Hospital",
+    "units": [
+      { "id": 1, "value": 1, "label": "DocItHealth Main Hospital" }
+    ]
+  }
+]

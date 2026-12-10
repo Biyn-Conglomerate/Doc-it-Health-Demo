@@ -1,0 +1,333 @@
+{
+  "result": [
+    {
+      "functionality": "Dashboard",
+      "routerLink": "/",
+      "drawerMenuPath": "/icons/dashboard.svg"
+    },
+    {
+      "functionality": "OPD",
+      "routerLink": "/opd",
+      "drawerMenuPath": "/icons/opd.svg",
+      "subMenuFunctionalityOne": [
+        {
+          "functionality": "Patient Registration",
+          "routerLink": "/opd/patientregistrationform",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "functionality": "Quick Registration",
+          "routerLink": "/opd/quickregistration",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "functionality": "Patient List",
+          "routerLink": "/opd/patientlist",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "functionality": "Visit List",
+          "routerLink": "/opd/visitlist",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "functionality": "OPD EMR",
+          "routerLink": "/opd/emr",
+          "subMenuFunctionalityTwo": null
+        }
+      ]
+    },
+    {
+      "functionality": "Appointments",
+      "routerLink": "/appointment",
+      "drawerMenuPath": "/icons/appointment.svg",
+      "subMenuFunctionalityOne": [
+        {
+          "functionality": "Book Appointment",
+          "routerLink": "/appointment/bookappointment",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "functionality": "Appointment List",
+          "routerLink": "/appointment/appointmentlist",
+          "subMenuFunctionalityTwo": null
+        }
+      ]
+    },
+    {
+      "functionality": "IPD",
+      "routerLink": "/ipd",
+      "drawerMenuPath": "/icons/ipd.svg",
+      "subMenuFunctionalityOne": [
+        {
+          "functionality": "Admission Form",
+          "routerLink": "/ipd/admission",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "functionality": "Admission List",
+          "routerLink": "/ipd/admissionlist",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "functionality": "Bed Allocation",
+          "routerLink": "/ipd/bedallocation",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "functionality": "Bed Transfer",
+          "routerLink": "/ipd/bedtransfer",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "functionality": "IPD EMR",
+          "routerLink": "/ipd/emr",
+          "subMenuFunctionalityTwo": null
+        }
+      ]
+    },
+    {
+      "functionality": "Billing",
+      "routerLink": "/billing",
+      "drawerMenuPath": "/icons/billing.svg",
+      "subMenuFunctionalityOne": [
+        {
+          "functionality": "OPD Bill",
+          "routerLink": "/billing/opd",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "functionality": "IPD Bill",
+          "routerLink": "/billing/ipd",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "functionality": "Bill Settlement",
+          "routerLink": "/billing/billsettlement",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "functionality": "Patient Advance",
+          "routerLink": "/billing/patientadvance",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "functionality": "Refund",
+          "routerLink": "/billing/refund",
+          "subMenuFunctionalityTwo": null
+        }
+      ]
+    },
+    {
+      "functionality": "LIMS",
+      "routerLink": "/lims",
+      "drawerMenuPath": "/icons/lims.svg",
+      "subMenuFunctionalityOne": [
+        {
+          "functionality": "Pathology",
+          "routerLink": "/lims/pathology",
+          "subMenuFunctionalityTwo": [
+            {
+              "functionality": "Work Order Generation",
+              "routerLink": "/lims/pathology/workOrderGeneration"
+            },
+            {
+              "functionality": "Sample Collection",
+              "routerLink": "/lims/pathology/sampleCollection"
+            },
+            {
+              "functionality": "Work Order View",
+              "routerLink": "/lims/pathology/workOrderView"
+            },
+            {
+              "functionality": "Work Order Status",
+              "routerLink": "/lims/pathology/workOrderStatus"
+            }
+          ]
+        },
+        {
+          "functionality": "Radiology Work Order",
+          "routerLink": "/lims/radiology/workOrderView",
+          "subMenuFunctionalityTwo": null
+        }
+      ]
+    },
+    {
+      "functionality": "Pharmacy",
+      "routerLink": "/pharmacy",
+      "drawerMenuPath": "/icons/pharmacy.svg",
+      "subMenuFunctionalityOne": [
+        {
+          "functionality": "Counter Sales",
+          "routerLink": "/pharmacy/countersales",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "functionality": "In-Patient Issue",
+          "routerLink": "/pharmacy/inpatientissue",
+          "subMenuFunctionalityTwo": null
+        }
+      ]
+    },
+    {
+      "functionality": "Masters",
+      "routerLink": "/masters",
+      "drawerMenuPath": "/icons/masters.svg",
+      "subMenuFunctionalityOne": [
+        {
+          "functionality": "Organization",
+          "routerLink": "/masters/organization/organizations",
+          "subMenuFunctionalityTwo": [
+            { "functionality": "Organizations", "routerLink": "/masters/organization/organizations" },
+            { "functionality": "Units", "routerLink": "/masters/organization/units" },
+            { "functionality": "Departments", "routerLink": "/masters/organization/departments" },
+            { "functionality": "Sub Departments", "routerLink": "/masters/organization/subdepartments" },
+            { "functionality": "Cabins", "routerLink": "/masters/organization/cabins" },
+            { "functionality": "Blocks", "routerLink": "/masters/organization/blocks" },
+            { "functionality": "Floors", "routerLink": "/masters/organization/floors" },
+            { "functionality": "Wards", "routerLink": "/masters/organization/wards" },
+            { "functionality": "Rooms", "routerLink": "/masters/organization/rooms" },
+            { "functionality": "Beds", "routerLink": "/masters/organization/beds" }
+          ]
+        },
+        {
+          "functionality": "Area",
+          "routerLink": "/masters/area/countries",
+          "subMenuFunctionalityTwo": [
+            { "functionality": "Countries", "routerLink": "/masters/area/countries" },
+            { "functionality": "States", "routerLink": "/masters/area/state" },
+            { "functionality": "Districts", "routerLink": "/masters/area/districts" },
+            { "functionality": "Talukas", "routerLink": "/masters/area/talukas" },
+            { "functionality": "Cities", "routerLink": "/masters/area/cities" },
+            { "functionality": "Pincode", "routerLink": "/masters/area/pinCode" },
+            { "functionality": "Areas", "routerLink": "/masters/area/areas" }
+          ]
+        },
+        {
+          "functionality": "General & Referral",
+          "routerLink": "/masters/genders",
+          "subMenuFunctionalityTwo": [
+            { "functionality": "Genders", "routerLink": "/masters/genders" },
+            { "functionality": "Citizen ID Proofs", "routerLink": "/masters/citizenidproofs" },
+            { "functionality": "Patient Category", "routerLink": "/masters/patientcategory" },
+            { "functionality": "Refer Type", "routerLink": "/masters/referral/refertype" },
+            { "functionality": "Refer By", "routerLink": "/masters/referral/referby" },
+            { "functionality": "Appointment Types", "routerLink": "/masters/appointment/typeofappointments" },
+            { "functionality": "Booking Source", "routerLink": "/masters/appointment/appointmentbookingsource" },
+            { "functionality": "Discharge Type", "routerLink": "/masters/ipd/dischargetype" },
+            { "functionality": "Drugs", "routerLink": "/masters/drug" }
+          ]
+        },
+        {
+          "functionality": "OPD Masters",
+          "routerLink": "/masters/opd/complaint",
+          "subMenuFunctionalityTwo": [
+            { "functionality": "Complaints", "routerLink": "/masters/opd/complaint" },
+            { "functionality": "Symptoms", "routerLink": "/masters/opd/symptoms" },
+            { "functionality": "Allergies", "routerLink": "/masters/opd/allergy" },
+            { "functionality": "ICD Codes", "routerLink": "/masters/opd/icdcode" },
+            { "functionality": "Vitals", "routerLink": "/masters/opd/vitals" },
+            { "functionality": "Dose Frequency", "routerLink": "/masters/opd/dosefrequency" },
+            { "functionality": "Instructions", "routerLink": "/masters/opd/instructions" },
+            { "functionality": "Route", "routerLink": "/masters/opd/route" },
+            { "functionality": "Doctor Advice", "routerLink": "/masters/opd/doctoradvice" }
+          ]
+        },
+        {
+          "functionality": "Billing Masters",
+          "routerLink": "/masters/billing/servicelisting",
+          "subMenuFunctionalityTwo": [
+            { "functionality": "Service Listing", "routerLink": "/masters/billing/servicelisting" },
+            { "functionality": "Service Creation", "routerLink": "/masters/billing/servicecreation" },
+            { "functionality": "Service Rate Matrix", "routerLink": "/masters/billing/serviceratematrix" },
+            { "functionality": "Category Rate Matrix", "routerLink": "/masters/billing/categoryratematrix" },
+            { "functionality": "Package Creation", "routerLink": "/masters/billing/packagecreation" },
+            { "functionality": "Discount Details", "routerLink": "/masters/billing/discountdetails" }
+          ]
+        },
+        {
+          "functionality": "User Management",
+          "routerLink": "/masters/usermanagement/roles",
+          "subMenuFunctionalityTwo": [
+            { "functionality": "Roles", "routerLink": "/masters/usermanagement/roles" },
+            { "functionality": "Employee Type", "routerLink": "/masters/usermanagement/employeetype" },
+            { "functionality": "Employee Master", "routerLink": "/masters/usermanagement/employeemaster" },
+            { "functionality": "Employee List", "routerLink": "/masters/usermanagement/employee" },
+            { "functionality": "Users", "routerLink": "/masters/usermanagement/employees/users" },
+            { "functionality": "Assign Functionalities", "routerLink": "/masters/usermanagement/assignfunctionalities" }
+          ]
+        },
+        {
+          "functionality": "Scheduling",
+          "routerLink": "/masters/scheduling/scheduling",
+          "subMenuFunctionalityTwo": [
+            { "functionality": "Doctor Scheduling", "routerLink": "/masters/scheduling/scheduling" },
+            { "functionality": "Doctor Listing", "routerLink": "/masters/scheduling/doctorListing" },
+            { "functionality": "Week Days", "routerLink": "/masters/scheduling/weekday" }
+          ]
+        },
+        {
+          "functionality": "Operation Theater",
+          "routerLink": "/masters/operationtheater/ottheater",
+          "subMenuFunctionalityTwo": [
+            { "functionality": "OT Theater", "routerLink": "/masters/operationtheater/ottheater" },
+            { "functionality": "OT Table", "routerLink": "/masters/operationtheater/ottable" },
+            { "functionality": "Anesthesia", "routerLink": "/masters/operationtheater/anesthesia" },
+            { "functionality": "Procedure Type", "routerLink": "/masters/operationtheater/proceduretype" },
+            { "functionality": "Operation Status", "routerLink": "/masters/operationtheater/operationstatus" },
+            { "functionality": "Consent Master", "routerLink": "/masters/operationtheater/consentmaster" }
+          ]
+        },
+        {
+          "functionality": "LIMS Masters",
+          "routerLink": "/masters/lims/pathology/category",
+          "subMenuFunctionalityTwo": [
+            { "functionality": "Pathology Category", "routerLink": "/masters/lims/pathology/category" },
+            { "functionality": "Parameters", "routerLink": "/masters/lims/pathology/parameter" },
+            { "functionality": "Parameter Units", "routerLink": "/masters/lims/pathology/parameterUnit" },
+            { "functionality": "Templates", "routerLink": "/masters/lims/pathology/template" },
+            { "functionality": "Antibiotics", "routerLink": "/masters/lims/pathology/antibiotic" },
+            { "functionality": "Machines", "routerLink": "/masters/lims/pathology/machine" },
+            { "functionality": "Modality Master", "routerLink": "/masters/lims/radiology/modalitymaster" },
+            { "functionality": "Radio Template", "routerLink": "/masters/lims/radiology/radiotemplate" }
+          ]
+        }
+      ]
+    },
+    {
+      "functionality": "Reports",
+      "routerLink": "/reports",
+      "drawerMenuPath": "/icons/reports.svg",
+      "subMenuFunctionalityOne": [
+        {
+          "id": 101,
+          "functionality": "OPD Reports",
+          "routerLink": "/reports/opd",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "id": 102,
+          "functionality": "Appointment Reports",
+          "routerLink": "/reports/appointments",
+          "subMenuFunctionalityTwo": null
+        },
+        {
+          "id": 103,
+          "functionality": "Revenue Reports",
+          "routerLink": "/reports/transactionRevenue",
+          "subMenuFunctionalityTwo": null
+        }
+      ]
+    }
+  ],
+  "components": [
+    { "routerLink": "/", "module": "Dashboard" },
+    { "routerLink": "/opd/patientregistrationform", "module": "OPD" },
+    { "routerLink": "/opd/patientlist", "module": "OPD" },
+    { "routerLink": "/appointment/bookappointment", "module": "Appointments" },
+    { "routerLink": "/appointment/appointmentlist", "module": "Appointments" },
+    { "routerLink": "/ipd/admissionlist", "module": "IPD" },
+    { "routerLink": "/billing/opd", "module": "Billing" },
+    { "routerLink": "/lims/pathology/workOrderView", "module": "LIMS" }
+  ]
+}

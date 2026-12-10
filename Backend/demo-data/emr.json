@@ -1,0 +1,156 @@
+{
+  "masters": {
+    "complaints": [
+      { "id": 1, "value": 1, "label": "Fever" },
+      { "id": 2, "value": 2, "label": "Chest Pain" },
+      { "id": 3, "value": 3, "label": "Headache" },
+      { "id": 4, "value": 4, "label": "Cough & Cold" },
+      { "id": 5, "value": 5, "label": "Joint Pain" }
+    ],
+    "documenttype": [
+      { "id": 1, "value": 1, "label": "Lab Report" },
+      { "id": 2, "value": 2, "label": "X-Ray" },
+      { "id": 3, "value": 3, "label": "ECG" },
+      { "id": 4, "value": 4, "label": "Discharge Summary" }
+    ],
+    "icdCode": [
+      { "id": 1, "value": 1, "label": "J06.9 - Acute upper respiratory infection" },
+      { "id": 2, "value": 2, "label": "I10 - Essential hypertension" },
+      { "id": 3, "value": 3, "label": "E11.9 - Type 2 diabetes mellitus" },
+      { "id": 4, "value": 4, "label": "R50.9 - Fever, unspecified" },
+      { "id": 5, "value": 5, "label": "M25.5 - Pain in joint" }
+    ],
+    "allergy": [
+      { "id": 1, "value": 1, "label": "Penicillin" },
+      { "id": 2, "value": 2, "label": "Dust" },
+      { "id": 3, "value": 3, "label": "Peanuts" },
+      { "id": 4, "value": 4, "label": "Sulfa Drugs" }
+    ],
+    "testTypes": [
+      { "id": 1, "value": 1, "label": "Pathology" },
+      { "id": 2, "value": 2, "label": "Radiology" },
+      { "id": 3, "value": 3, "label": "Cardiology" }
+    ],
+    "investigations": [
+      { "id": 1, "value": 1, "label": "Complete Blood Count (CBC)", "testTypeId": 1 },
+      { "id": 2, "value": 2, "label": "Lipid Profile", "testTypeId": 1 },
+      { "id": 3, "value": 3, "label": "Chest X-Ray PA View", "testTypeId": 2 },
+      { "id": 4, "value": 4, "label": "12-Lead ECG", "testTypeId": 3 }
+    ],
+    "symptoms": [
+      { "id": 1, "value": 1, "label": "Fatigue" },
+      { "id": 2, "value": 2, "label": "Shortness of Breath" },
+      { "id": 3, "value": 3, "label": "Nausea" },
+      { "id": 4, "value": 4, "label": "Dizziness" }
+    ],
+    "services": [
+      { "id": 1, "value": 1, "label": "OPD Consultation" },
+      { "id": 2, "value": 2, "label": "ECG Recording" },
+      { "id": 3, "value": 3, "label": "Nebulization" },
+      { "id": 4, "value": 4, "label": "Wound Dressing" }
+    ],
+    "drugs": [
+      { "id": 1, "value": 1, "label": "Paracetamol 500mg Tablet" },
+      { "id": 2, "value": 2, "label": "Amoxicillin 500mg Capsule" },
+      { "id": 3, "value": 3, "label": "Cetirizine 10mg Tablet" },
+      { "id": 4, "value": 4, "label": "Pantoprazole 40mg Tablet" },
+      { "id": 5, "value": 5, "label": "Metformin 500mg Tablet" }
+    ],
+    "instructions": [
+      { "id": 1, "value": 1, "label": "After Food" },
+      { "id": 2, "value": 2, "label": "Before Food" },
+      { "id": 3, "value": 3, "label": "At Bedtime" },
+      { "id": 4, "value": 4, "label": "SOS (When Needed)" }
+    ],
+    "frequency": [
+      { "id": 1, "value": 1, "label": "1-0-1 (Twice Daily)" },
+      { "id": 2, "value": 2, "label": "1-1-1 (Thrice Daily)" },
+      { "id": 3, "value": 3, "label": "1-0-0 (Once Morning)" },
+      { "id": 4, "value": 4, "label": "0-0-1 (Once Night)" }
+    ],
+    "dose": [
+      { "id": 1, "value": 1, "label": "1 Tablet" },
+      { "id": 2, "value": 2, "label": "2 Tablets" },
+      { "id": 3, "value": 3, "label": "5 ml" },
+      { "id": 4, "value": 4, "label": "10 ml" }
+    ],
+    "route": [
+      { "id": 1, "value": 1, "label": "Oral" },
+      { "id": 2, "value": 2, "label": "IV" },
+      { "id": 3, "value": 3, "label": "IM" },
+      { "id": 4, "value": 4, "label": "Topical" }
+    ]
+  },
+  "vitalsHistory": [
+    {
+      "date": "2026-10-15",
+      "temperature": 98.4,
+      "pulseRate": 76,
+      "bloodPressure": "122/80",
+      "bpSystolic": 122,
+      "bpDiastolic": 80,
+      "spo2": 99,
+      "weight": 72,
+      "height": 175,
+      "bmi": 23.5
+    },
+    {
+      "date": "2026-11-12",
+      "temperature": 98.8,
+      "pulseRate": 80,
+      "bloodPressure": "126/82",
+      "bpSystolic": 126,
+      "bpDiastolic": 82,
+      "spo2": 98,
+      "weight": 71.5,
+      "height": 175,
+      "bmi": 23.3
+    },
+    {
+      "date": "2026-12-10",
+      "temperature": 99.1,
+      "pulseRate": 78,
+      "bloodPressure": "120/78",
+      "bpSystolic": 120,
+      "bpDiastolic": 78,
+      "spo2": 99,
+      "weight": 71,
+      "height": 175,
+      "bmi": 23.2
+    }
+  ],
+  "assessments": {
+    "VST-2026-001": {
+      "pastHistory": "Mild seasonal allergy; no prior surgeries.",
+      "advisedForAdmission": false,
+      "vitals": [
+        {
+          "temperature": "99.1",
+          "pulseRate": "78",
+          "bloodPressure": "120/78",
+          "spo2": "99",
+          "weight": "71",
+          "height": "175"
+        }
+      ],
+      "complaints": [{ "complaint": "Fever", "since": "2 Days" }],
+      "allergies": [{ "allergyType": "Dust", "allergyDescription": "Seasonal sneezing" }],
+      "symptoms": [{ "symptoms": "Fatigue" }],
+      "diagnosis": [{ "icd": "J06.9 - Acute upper respiratory infection", "status": "Provisional" }],
+      "investigations": [{ "investigation": "Complete Blood Count (CBC)", "testType": "Pathology" }],
+      "services": [{ "serviceName": "OPD Consultation" }],
+      "documents": [],
+      "prescriptions": [
+        {
+          "drugName": "Paracetamol 500mg Tablet",
+          "frequency": "1-0-1 (Twice Daily)",
+          "dosage": "1 Tablet",
+          "instruction": "After Food",
+          "duration": "5",
+          "durationIn": "Days",
+          "route": "Oral"
+        }
+      ]
+    }
+  }
+}

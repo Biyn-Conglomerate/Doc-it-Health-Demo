@@ -1,0 +1,450 @@
+{
+  "default": [
+    {
+      "id": 1,
+      "functionality": "OPD",
+      "isChecked": true,
+      "subFunction": [
+        {
+          "id": 11,
+          "functionality": "Patient Registration",
+          "isChecked": true,
+          "permissions": [
+            {
+              "id": 1,
+              "permission": "Create",
+              "isChecked": true
+            },
+            {
+              "id": 2,
+              "permission": "View",
+              "isChecked": true
+            },
+            {
+              "id": 3,
+              "permission": "Edit",
+              "isChecked": true
+            },
+            {
+              "id": 4,
+              "permission": "Delete",
+              "isChecked": false
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "functionality": "Patient List",
+          "isChecked": true,
+          "permissions": [
+            {
+              "id": 1,
+              "permission": "View",
+              "isChecked": true
+            },
+            {
+              "id": 2,
+              "permission": "Edit",
+              "isChecked": true
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "functionality": "OPD EMR",
+          "isChecked": true,
+          "permissions": [
+            {
+              "id": 1,
+              "permission": "Create",
+              "isChecked": true
+            },
+            {
+              "id": 2,
+              "permission": "View",
+              "isChecked": true
+            },
+            {
+              "id": 3,
+              "permission": "Edit",
+              "isChecked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "functionality": "IPD",
+      "isChecked": true,
+      "subFunction": [
+        {
+          "id": 21,
+          "functionality": "Admission & Bed Allocation",
+          "isChecked": true,
+          "permissions": [
+            {
+              "id": 1,
+              "permission": "Create",
+              "isChecked": true
+            },
+            {
+              "id": 2,
+              "permission": "View",
+              "isChecked": true
+            },
+            {
+              "id": 3,
+              "permission": "Edit",
+              "isChecked": true
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "functionality": "Bed Transfer",
+          "isChecked": false,
+          "permissions": [
+            {
+              "id": 1,
+              "permission": "Create",
+              "isChecked": false
+            },
+            {
+              "id": 2,
+              "permission": "View",
+              "isChecked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "functionality": "Billing",
+      "isChecked": true,
+      "subFunction": [
+        {
+          "id": 31,
+          "functionality": "OPD & IPD Billing",
+          "isChecked": true,
+          "permissions": [
+            {
+              "id": 1,
+              "permission": "Create",
+              "isChecked": true
+            },
+            {
+              "id": 2,
+              "permission": "View",
+              "isChecked": true
+            },
+            {
+              "id": 3,
+              "permission": "Edit",
+              "isChecked": false
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "functionality": "Bill Settlement & Refund",
+          "isChecked": true,
+          "permissions": [
+            {
+              "id": 1,
+              "permission": "Create",
+              "isChecked": true
+            },
+            {
+              "id": 2,
+              "permission": "View",
+              "isChecked": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "functionality": "Masters",
+      "isChecked": true,
+      "subFunction": [
+        {
+          "id": 41,
+          "functionality": "Organization & Area Masters",
+          "isChecked": true,
+          "permissions": [
+            {
+              "id": 1,
+              "permission": "Create",
+              "isChecked": true
+            },
+            {
+              "id": 2,
+              "permission": "View",
+              "isChecked": true
+            },
+            {
+              "id": 3,
+              "permission": "Edit",
+              "isChecked": true
+            },
+            {
+              "id": 4,
+              "permission": "Delete",
+              "isChecked": true
+            }
+          ]
+        },
+        {
+          "id": 42,
+          "functionality": "User Management",
+          "isChecked": true,
+          "permissions": [
+            {
+              "id": 1,
+              "permission": "Create",
+              "isChecked": true
+            },
+            {
+              "id": 2,
+              "permission": "View",
+              "isChecked": true
+            },
+            {
+              "id": 3,
+              "permission": "Edit",
+              "isChecked": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "byRole": {
+    "1": [
+      {
+        "id": 1,
+        "functionality": "OPD",
+        "isChecked": true,
+        "subFunction": [
+          {
+            "id": 11,
+            "functionality": "Patient Registration",
+            "isChecked": true,
+            "permissions": [
+              {
+                "id": 1,
+                "permission": "Create",
+                "isChecked": true
+              },
+              {
+                "id": 2,
+                "permission": "View",
+                "isChecked": true
+              },
+              {
+                "id": 3,
+                "permission": "Edit",
+                "isChecked": true
+              },
+              {
+                "id": 4,
+                "permission": "Delete",
+                "isChecked": false
+              }
+            ]
+          },
+          {
+            "id": 12,
+            "functionality": "Patient List",
+            "isChecked": true,
+            "permissions": [
+              {
+                "id": 1,
+                "permission": "View",
+                "isChecked": true
+              },
+              {
+                "id": 2,
+                "permission": "Edit",
+                "isChecked": true
+              }
+            ]
+          },
+          {
+            "id": 13,
+            "functionality": "OPD EMR",
+            "isChecked": true,
+            "permissions": [
+              {
+                "id": 1,
+                "permission": "Create",
+                "isChecked": true
+              },
+              {
+                "id": 2,
+                "permission": "View",
+                "isChecked": true
+              },
+              {
+                "id": 3,
+                "permission": "Edit",
+                "isChecked": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "functionality": "IPD",
+        "isChecked": true,
+        "subFunction": [
+          {
+            "id": 21,
+            "functionality": "Admission & Bed Allocation",
+            "isChecked": true,
+            "permissions": [
+              {
+                "id": 1,
+                "permission": "Create",
+                "isChecked": true
+              },
+              {
+                "id": 2,
+                "permission": "View",
+                "isChecked": true
+              },
+              {
+                "id": 3,
+                "permission": "Edit",
+                "isChecked": true
+              }
+            ]
+          },
+          {
+            "id": 22,
+            "functionality": "Bed Transfer",
+            "isChecked": false,
+            "permissions": [
+              {
+                "id": 1,
+                "permission": "Create",
+                "isChecked": false
+              },
+              {
+                "id": 2,
+                "permission": "View",
+                "isChecked": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "functionality": "Billing",
+        "isChecked": true,
+        "subFunction": [
+          {
+            "id": 31,
+            "functionality": "OPD & IPD Billing",
+            "isChecked": true,
+            "permissions": [
+              {
+                "id": 1,
+                "permission": "Create",
+                "isChecked": true
+              },
+              {
+                "id": 2,
+                "permission": "View",
+                "isChecked": true
+              },
+              {
+                "id": 3,
+                "permission": "Edit",
+                "isChecked": false
+              }
+            ]
+          },
+          {
+            "id": 32,
+            "functionality": "Bill Settlement & Refund",
+            "isChecked": true,
+            "permissions": [
+              {
+                "id": 1,
+                "permission": "Create",
+                "isChecked": true
+              },
+              {
+                "id": 2,
+                "permission": "View",
+                "isChecked": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "functionality": "Masters",
+        "isChecked": true,
+        "subFunction": [
+          {
+            "id": 41,
+            "functionality": "Organization & Area Masters",
+            "isChecked": true,
+            "permissions": [
+              {
+                "id": 1,
+                "permission": "Create",
+                "isChecked": true
+              },
+              {
+                "id": 2,
+                "permission": "View",
+                "isChecked": true
+              },
+              {
+                "id": 3,
+                "permission": "Edit",
+                "isChecked": true
+              },
+              {
+                "id": 4,
+                "permission": "Delete",
+                "isChecked": true
+              }
+            ]
+          },
+          {
+            "id": 42,
+            "functionality": "User Management",
+            "isChecked": true,
+            "permissions": [
+              {
+                "id": 1,
+                "permission": "Create",
+                "isChecked": true
+              },
+              {
+                "id": 2,
+                "permission": "View",
+                "isChecked": true
+              },
+              {
+                "id": 3,
+                "permission": "Edit",
+                "isChecked": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

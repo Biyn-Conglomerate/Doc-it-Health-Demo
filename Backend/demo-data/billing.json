@@ -1,0 +1,320 @@
+{
+  "patients": [
+    {
+      "id": 1,
+      "value": 1,
+      "label": "UHID-1001 | Rohan Deshmukh | 9876543210",
+      "unitId": 1,
+      "visitId": 1,
+      "patientId": 1,
+      "patientName": "Rohan Deshmukh",
+      "uhid": "UHID-1001",
+      "mobileNumber": "9876543210",
+      "age": "34 Y",
+      "visitDate": "2026-12-10",
+      "cashBalance": 1500
+    },
+    {
+      "id": 2,
+      "value": 2,
+      "label": "UHID-1002 | Ananya Iyer | 9822334455",
+      "unitId": 1,
+      "visitId": 2,
+      "patientId": 2,
+      "patientName": "Ananya Iyer",
+      "uhid": "UHID-1002",
+      "mobileNumber": "9822334455",
+      "age": "28 Y",
+      "visitDate": "2026-12-10",
+      "cashBalance": 500
+    },
+    {
+      "id": 3,
+      "value": 3,
+      "label": "UHID-1003 | Karan Malhotra | 9811223344",
+      "unitId": 1,
+      "visitId": 3,
+      "patientId": 3,
+      "patientName": "Karan Malhotra",
+      "uhid": "UHID-1003",
+      "mobileNumber": "9811223344",
+      "age": "9 Y",
+      "visitDate": "2026-12-10",
+      "cashBalance": 0
+    }
+  ],
+  "servicesCatalog": [
+    { "id": 1, "value": 1, "serviceId": 1, "label": "OPD Consultation - Cardiology", "serviceName": "OPD Consultation - Cardiology", "serviceRate": 800, "rate": 800 },
+    { "id": 2, "value": 2, "serviceId": 2, "label": "12-Lead ECG", "serviceName": "12-Lead ECG", "serviceRate": 500, "rate": 500 },
+    { "id": 3, "value": 3, "serviceId": 3, "label": "Complete Blood Count (CBC)", "serviceName": "Complete Blood Count (CBC)", "serviceRate": 350, "rate": 350 },
+    { "id": 4, "value": 4, "serviceId": 4, "label": "Chest X-Ray PA View", "serviceName": "Chest X-Ray PA View", "serviceRate": 600, "rate": 600 },
+    { "id": 5, "value": 5, "serviceId": 5, "label": "OPD Consultation - Orthopedics", "serviceName": "OPD Consultation - Orthopedics", "serviceRate": 700, "rate": 700 }
+  ],
+  "billInfoByVisit": {
+    "1": [
+      {
+        "id": 1,
+        "serviceId": 1,
+        "serviceName": "OPD Consultation - Cardiology",
+        "label": "OPD Consultation - Cardiology",
+        "doctor": { "id": 1, "value": 1, "label": "Dr. Aisha Sharma" },
+        "doctorName": "Dr. Aisha Sharma",
+        "quantity": 1,
+        "serviceRate": 800,
+        "discountPercent": 0,
+        "discountAmount": 0
+      },
+      {
+        "id": 2,
+        "serviceId": 2,
+        "serviceName": "12-Lead ECG",
+        "label": "12-Lead ECG",
+        "doctor": { "id": 1, "value": 1, "label": "Dr. Aisha Sharma" },
+        "doctorName": "Dr. Aisha Sharma",
+        "quantity": 1,
+        "serviceRate": 500,
+        "discountPercent": 0,
+        "discountAmount": 0
+      }
+    ],
+    "2": [
+      {
+        "id": 3,
+        "serviceId": 5,
+        "serviceName": "OPD Consultation - Orthopedics",
+        "label": "OPD Consultation - Orthopedics",
+        "doctor": { "id": 2, "value": 2, "label": "Dr. Vikram Patel" },
+        "doctorName": "Dr. Vikram Patel",
+        "quantity": 1,
+        "serviceRate": 700,
+        "discountPercent": 10,
+        "discountAmount": 70
+      }
+    ]
+  },
+  "billsByVisit": {
+    "1": [
+      {
+        "id": 101,
+        "billId": 101,
+        "visitId": 1,
+        "Bill No": "BILL-2026-001",
+        "Bill Date": "2026-12-10",
+        "Total Amount": 1300,
+        "Concession": 0,
+        "Net Amount": 1300,
+        "Paid Amount": 1300,
+        "Balance Amount": 0,
+        "cashBalance": 1500,
+        "Status": "Paid"
+      }
+    ],
+    "2": [
+      {
+        "id": 102,
+        "billId": 102,
+        "visitId": 2,
+        "Bill No": "BILL-2026-002",
+        "Bill Date": "2026-12-10",
+        "Total Amount": 700,
+        "Concession": 70,
+        "Net Amount": 630,
+        "Paid Amount": 300,
+        "Balance Amount": 330,
+        "cashBalance": 500,
+        "Status": "Partial"
+      }
+    ]
+  },
+  "ipdChargesByAdmission": {
+    "1": [
+      {
+        "Id": 1,
+        "serviceId": 10,
+        "doctorId": 1,
+        "Service Name": "ICU Bed Charges (3 Days)",
+        "Doctor Name": "Dr. Aisha Sharma",
+        "Date": "2026-12-08",
+        "Quantity": 3,
+        "Rate": 4500,
+        "Discount": 0,
+        "Total Amount": 13500,
+        "billType": "Company"
+      },
+      {
+        "Id": 2,
+        "serviceId": 2,
+        "doctorId": 1,
+        "Service Name": "12-Lead ECG & Cardiac Monitoring",
+        "Doctor Name": "Dr. Aisha Sharma",
+        "Date": "2026-12-09",
+        "Quantity": 1,
+        "Rate": 1500,
+        "Discount": 0,
+        "Total Amount": 1500,
+        "billType": "Patient"
+      },
+      {
+        "Id": 3,
+        "serviceId": 11,
+        "doctorId": 1,
+        "Service Name": "Cardiac Care Package",
+        "Doctor Name": "Dr. Aisha Sharma",
+        "Date": "2026-12-09",
+        "Quantity": 1,
+        "Rate": 8000,
+        "Discount": 500,
+        "Total Amount": 7500,
+        "billType": "Package"
+      }
+    ],
+    "2": [
+      {
+        "Id": 4,
+        "serviceId": 12,
+        "doctorId": 4,
+        "Service Name": "General Ward Bed Charges (2 Days)",
+        "Doctor Name": "Dr. Rajesh Kulkarni",
+        "Date": "2026-12-09",
+        "Quantity": 2,
+        "Rate": 1200,
+        "Discount": 0,
+        "Total Amount": 2400,
+        "billType": "Patient"
+      },
+      {
+        "Id": 5,
+        "serviceId": 3,
+        "doctorId": 4,
+        "Service Name": "Complete Blood Count (CBC)",
+        "Doctor Name": "Dr. Rajesh Kulkarni",
+        "Date": "2026-12-10",
+        "Quantity": 1,
+        "Rate": 350,
+        "Discount": 0,
+        "Total Amount": 350,
+        "billType": "Patient"
+      }
+    ],
+    "3": [
+      {
+        "Id": 6,
+        "serviceId": 13,
+        "doctorId": 2,
+        "Service Name": "Semi-Private Room Charges (1 Day)",
+        "Doctor Name": "Dr. Vikram Patel",
+        "Date": "2026-12-10",
+        "Quantity": 1,
+        "Rate": 2500,
+        "Discount": 0,
+        "Total Amount": 2500,
+        "billType": "Company"
+      }
+    ]
+  },
+  "settlementBills": [
+    {
+      "id": 201,
+      "billId": 201,
+      "patientId": 1,
+      "Bill No": "BILL-2026-001",
+      "Bill Date": "2026-12-10",
+      "UHID": "UHID-1001",
+      "Patient Name": "Rohan Deshmukh",
+      "totalAmount": 1300,
+      "Total Amount": 1300,
+      "Paid Amount": 800,
+      "OutStanding": 500,
+      "patientCategory": "Self",
+      "isIpd": false,
+      "Status": "Pending"
+    },
+    {
+      "id": 202,
+      "billId": 202,
+      "patientId": 2,
+      "Bill No": "BILL-2026-002",
+      "Bill Date": "2026-12-10",
+      "UHID": "UHID-1002",
+      "Patient Name": "Ananya Iyer",
+      "totalAmount": 630,
+      "Total Amount": 630,
+      "Paid Amount": 300,
+      "OutStanding": 330,
+      "patientCategory": "Self",
+      "isIpd": false,
+      "Status": "Pending"
+    },
+    {
+      "id": 203,
+      "billId": 203,
+      "patientId": 5,
+      "Bill No": "BILL-IPD-001",
+      "Bill Date": "2026-12-09",
+      "UHID": "UHID-1005",
+      "Patient Name": "Arjun Nair",
+      "totalAmount": 13500,
+      "Total Amount": 13500,
+      "Paid Amount": 5000,
+      "OutStanding": 8500,
+      "patientCategory": "Star Health Insurance",
+      "isIpd": true,
+      "Status": "Pending"
+    },
+    {
+      "id": 204,
+      "billId": 204,
+      "patientId": 4,
+      "Bill No": "BILL-IPD-002",
+      "Bill Date": "2026-12-10",
+      "UHID": "UHID-1004",
+      "Patient Name": "Sneha Joshi",
+      "totalAmount": 2500,
+      "Total Amount": 2500,
+      "Paid Amount": 1000,
+      "OutStanding": 1500,
+      "patientCategory": "Biyn Technologies",
+      "isIpd": true,
+      "Status": "Pending"
+    }
+  ],
+  "refunds": [
+    {
+      "id": 1,
+      "Receipt No": "REF-2026-001",
+      "Refund Date": "2026-12-09",
+      "UHID": "UHID-1001",
+      "Patient Name": "Rohan Deshmukh",
+      "Bill No": "BILL-2026-001",
+      "Refund Amount": 500,
+      "Payment Mode": "Cash",
+      "Reason": "Duplicate Charge",
+      "Status": "Approved"
+    },
+    {
+      "id": 2,
+      "Receipt No": "REF-2026-002",
+      "Refund Date": "2026-12-10",
+      "UHID": "UHID-1002",
+      "Patient Name": "Ananya Iyer",
+      "Bill No": "BILL-2026-002",
+      "Refund Amount": 300,
+      "Payment Mode": "UPI",
+      "Reason": "Service Cancelled",
+      "Status": "Processed"
+    },
+    {
+      "id": 3,
+      "Receipt No": "REF-2026-003",
+      "Refund Date": "2026-12-10",
+      "UHID": "UHID-1005",
+      "Patient Name": "Arjun Nair",
+      "Bill No": "BILL-IPD-001",
+      "Refund Amount": 1500,
+      "Payment Mode": "Card",
+      "Reason": "Excess Advance Deposit",
+      "Status": "Approved"
+    }
+  ],
+  "payments": []
+}

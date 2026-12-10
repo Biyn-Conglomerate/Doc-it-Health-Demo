@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "patientVisitId": 1,
+    "patientId": 1,
+    "Visit Number": "VST-2026-001",
+    "UHID": "UHID-1001",
+    "Patient Name": "Rohan Deshmukh",
+    "Mobile Number": "9876543210",
+    "Department": "Cardiology",
+    "Doctor Name": "Dr. Aisha Sharma",
+    "Visit Date": "2026-12-10",
+    "Visit Type": "OPD Consultation",
+    "Patient Category": "Self",
+    "Status": "Confirmed"
+  },
+  {
+    "id": 2,
+    "patientVisitId": 2,
+    "patientId": 2,
+    "Visit Number": "VST-2026-002",
+    "UHID": "UHID-1002",
+    "Patient Name": "Ananya Iyer",
+    "Mobile Number": "9822334455",
+    "Department": "Orthopedics",
+    "Doctor Name": "Dr. Vikram Patel",
+    "Visit Date": "2026-12-10",
+    "Visit Type": "Follow-Up Visit",
+    "Patient Category": "Insurance",
+    "Status": "Ongoing"
+  },
+  {
+    "id": 3,
+    "patientVisitId": 3,
+    "patientId": 3,
+    "Visit Number": "VST-2026-003",
+    "UHID": "UHID-1003",
+    "Patient Name": "Karan Malhotra",
+    "Mobile Number": "9811223344",
+    "Department": "Pediatrics",
+    "Doctor Name": "Dr. Meera Nair",
+    "Visit Date": "2026-12-10",
+    "Visit Type": "OPD Consultation",
+    "Patient Category": "Self",
+    "Status": "Confirmed"
+  },
+  {
+    "id": 4,
+    "patientVisitId": 4,
+    "patientId": 4,
+    "Visit Number": "VST-2026-004",
+    "UHID": "UHID-1004",
+    "Patient Name": "Sneha Joshi",
+    "Mobile Number": "9765432109",
+    "Department": "Dermatology",
+    "Doctor Name": "Dr. Priya Menon",
+    "Visit Date": "2026-12-10",
+    "Visit Type": "OPD Consultation",
+    "Patient Category": "Corporate",
+    "Status": "Completed"
+  }
+]

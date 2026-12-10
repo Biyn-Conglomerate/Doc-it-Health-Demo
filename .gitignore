@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+Frontend/node_modules/
+
+# Build outputs
+dist/
+Frontend/dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+Backend/.venv/
+
+# Logs & OS files
+*.log
+nohup.out
+Frontend/nohup.out
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local

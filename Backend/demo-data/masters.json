@@ -1,0 +1,159 @@
+{
+  "isd": [
+    { "id": 1, "value": 1, "label": "+91" },
+    { "id": 2, "value": 2, "label": "+1" },
+    { "id": 3, "value": 3, "label": "+44" }
+  ],
+  "prefix": [
+    { "id": 1, "value": 1, "label": "Mr." },
+    { "id": 2, "value": 2, "label": "Mrs." },
+    { "id": 3, "value": 3, "label": "Ms." },
+    { "id": 4, "value": 4, "label": "Dr." },
+    { "id": 5, "value": 5, "label": "Master" }
+  ],
+  "genders": [
+    { "id": 1, "value": 1, "label": "Male" },
+    { "id": 2, "value": 2, "label": "Female" },
+    { "id": 3, "value": 3, "label": "Other" }
+  ],
+  "bloodgroups": [
+    { "id": 1, "value": 1, "label": "A+" },
+    { "id": 2, "value": 2, "label": "A-" },
+    { "id": 3, "value": 3, "label": "B+" },
+    { "id": 4, "value": 4, "label": "B-" },
+    { "id": 5, "value": 5, "label": "O+" },
+    { "id": 6, "value": 6, "label": "O-" },
+    { "id": 7, "value": 7, "label": "AB+" },
+    { "id": 8, "value": 8, "label": "AB-" }
+  ],
+  "maritalstatus": [
+    { "id": 1, "value": 1, "label": "Single" },
+    { "id": 2, "value": 2, "label": "Married" },
+    { "id": 3, "value": 3, "label": "Widowed" },
+    { "id": 4, "value": 4, "label": "Divorced" }
+  ],
+  "nationality": [
+    { "id": 1, "value": 1, "label": "Indian" },
+    { "id": 2, "value": 2, "label": "American" },
+    { "id": 3, "value": 3, "label": "British" }
+  ],
+  "citizenidproofs": [
+    { "id": 1, "value": 1, "label": "Aadhaar Card" },
+    { "id": 2, "value": 2, "label": "PAN Card" },
+    { "id": 3, "value": 3, "label": "Passport" },
+    { "id": 4, "value": 4, "label": "Driving License" }
+  ],
+  "countries": [
+    { "id": 1, "value": 1, "label": "India" }
+  ],
+  "states": [
+    { "id": 1, "value": 1, "label": "Maharashtra", "countryId": 1 },
+    { "id": 2, "value": 2, "label": "Karnataka", "countryId": 1 },
+    { "id": 3, "value": 3, "label": "Kerala", "countryId": 1 }
+  ],
+  "districts": [
+    { "id": 1, "value": 1, "label": "Pune", "stateId": 1 },
+    { "id": 2, "value": 2, "label": "Mumbai", "stateId": 1 },
+    { "id": 3, "value": 3, "label": "Bengaluru Urban", "stateId": 2 },
+    { "id": 4, "value": 4, "label": "Ernakulam", "stateId": 3 }
+  ],
+  "talukas": [
+    { "id": 1, "value": 1, "label": "Haveli", "districtId": 1 },
+    { "id": 2, "value": 2, "label": "Mumbai City", "districtId": 2 },
+    { "id": 3, "value": 3, "label": "Bengaluru North", "districtId": 3 },
+    { "id": 4, "value": 4, "label": "Kanayannur", "districtId": 4 }
+  ],
+  "cities": [
+    { "id": 1, "value": 1, "label": "Pune", "talukaId": 1 },
+    { "id": 2, "value": 2, "label": "Mumbai", "talukaId": 2 },
+    { "id": 3, "value": 3, "label": "Bengaluru", "talukaId": 3 },
+    { "id": 4, "value": 4, "label": "Kochi", "talukaId": 4 }
+  ],
+  "pincodes": [
+    { "id": 1, "value": 1, "label": "411001", "cityId": 1, "talukaId": 1, "districtId": 1, "stateId": 1, "countryId": 1 },
+    { "id": 2, "value": 2, "label": "400001", "cityId": 2, "talukaId": 2, "districtId": 2, "stateId": 1, "countryId": 1 },
+    { "id": 3, "value": 3, "label": "560001", "cityId": 3, "talukaId": 3, "districtId": 3, "stateId": 2, "countryId": 1 },
+    { "id": 4, "value": 4, "label": "682001", "cityId": 4, "talukaId": 4, "districtId": 4, "stateId": 3, "countryId": 1 }
+  ],
+  "areas": [
+    { "id": 1, "value": 1, "label": "Shivajinagar", "pincodeId": 1 },
+    { "id": 2, "value": 2, "label": "Koregaon Park", "pincodeId": 1 },
+    { "id": 3, "value": 3, "label": "Fort", "pincodeId": 2 },
+    { "id": 4, "value": 4, "label": "MG Road", "pincodeId": 3 },
+    { "id": 5, "value": 5, "label": "Marine Drive", "pincodeId": 4 }
+  ],
+  "units": [
+    { "id": 1, "value": 1, "label": "DocItHealth Main Hospital" },
+    { "id": 2, "value": 2, "label": "DocItHealth City Clinic" }
+  ],
+  "departments": [
+    { "id": 1, "value": 1, "label": "Cardiology", "unitId": 1 },
+    { "id": 2, "value": 2, "label": "Orthopedics", "unitId": 1 },
+    { "id": 3, "value": 3, "label": "Pediatrics", "unitId": 1 },
+    { "id": 4, "value": 4, "label": "General Medicine", "unitId": 1 },
+    { "id": 5, "value": 5, "label": "Dermatology", "unitId": 1 }
+  ],
+  "subdepartments": [
+    { "id": 1, "value": 1, "label": "Interventional Cardiology", "departmentId": 1 },
+    { "id": 2, "value": 2, "label": "Joint Replacement", "departmentId": 2 },
+    { "id": 3, "value": 3, "label": "Neonatology", "departmentId": 3 },
+    { "id": 4, "value": 4, "label": "Internal Medicine", "departmentId": 4 },
+    { "id": 5, "value": 5, "label": "Clinical Dermatology", "departmentId": 5 }
+  ],
+  "doctors": [
+    { "id": 1, "value": 1, "label": "Dr. Aisha Sharma", "departmentId": 1 },
+    { "id": 2, "value": 2, "label": "Dr. Vikram Patel", "departmentId": 2 },
+    { "id": 3, "value": 3, "label": "Dr. Meera Nair", "departmentId": 3 },
+    { "id": 4, "value": 4, "label": "Dr. Rajesh Kulkarni", "departmentId": 4 },
+    { "id": 5, "value": 5, "label": "Dr. Priya Menon", "departmentId": 5 }
+  ],
+  "cabins": [
+    { "id": 1, "value": 1, "label": "OPD Cabin 101" },
+    { "id": 2, "value": 2, "label": "OPD Cabin 102" },
+    { "id": 3, "value": 3, "label": "OPD Cabin 103" }
+  ],
+  "refertype": [
+    { "id": 1, "value": 1, "label": "Self" },
+    { "id": 2, "value": 2, "label": "Doctor" },
+    { "id": 3, "value": 3, "label": "Hospital" }
+  ],
+  "referraldoctors": [
+    { "id": 1, "value": 1, "label": "Dr. Suresh Rao" },
+    { "id": 2, "value": 2, "label": "Dr. Kavita Deshpande" }
+  ],
+  "patienttype": [
+    { "id": 1, "value": 1, "label": "New" },
+    { "id": 2, "value": 2, "label": "Follow-Up" }
+  ],
+  "patientsource": [
+    { "id": 1, "value": 1, "label": "Walk-In" },
+    { "id": 2, "value": 2, "label": "Online" },
+    { "id": 3, "value": 3, "label": "Phone" }
+  ],
+  "visittype": [
+    { "id": 1, "value": 1, "label": "OPD Consultation" },
+    { "id": 2, "value": 2, "label": "Follow-Up Visit" },
+    { "id": 3, "value": 3, "label": "Emergency" }
+  ],
+  "patientCategory": [
+    { "id": 1, "value": 1, "label": "Self" },
+    { "id": 2, "value": 2, "label": "Insurance" },
+    { "id": 3, "value": 3, "label": "Corporate" }
+  ],
+  "company": [
+    { "id": 1, "value": 1, "label": "Star Health Insurance", "patientCategory": "Insurance" },
+    { "id": 2, "value": 2, "label": "HDFC Ergo", "patientCategory": "Insurance" },
+    { "id": 3, "value": 3, "label": "Biyn Technologies", "patientCategory": "Corporate" }
+  ],
+  "tariffs": [
+    { "id": 1, "value": 1, "label": "Hospital Standard" },
+    { "id": 2, "value": 2, "label": "Corporate Tariff" },
+    { "id": 3, "value": 3, "label": "Insurance Tariff" }
+  ],
+  "patientrelationship": [
+    { "id": 1, "value": 1, "label": "Spouse" },
+    { "id": 2, "value": 2, "label": "Parent" },
+    { "id": 3, "value": 3, "label": "Child" },
+    { "id": 4, "value": 4, "label": "Sibling" }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "Appointment Id": 101,
+    "Patient Name": "Rohan Deshmukh",
+    "Doctor Name": "Dr. Aisha Sharma",
+    "Department Name": "Cardiology",
+    "Appointment Date": "2026-12-10",
+    "Appointment time": "10:00 AM",
+    "Mobile Number": "9876543210",
+    "Appointment Status": "Confirmed",
+    "Status": "Confirmed"
+  },
+  {
+    "id": 2,
+    "Appointment Id": 102,
+    "Patient Name": "Ananya Iyer",
+    "Doctor Name": "Dr. Vikram Patel",
+    "Department Name": "Orthopedics",
+    "Appointment Date": "2026-12-10",
+    "Appointment time": "10:30 AM",
+    "Mobile Number": "9822334455",
+    "Appointment Status": "Confirmed",
+    "Status": "Confirmed"
+  },
+  {
+    "id": 3,
+    "Appointment Id": 103,
+    "Patient Name": "Karan Malhotra",
+    "Doctor Name": "Dr. Meera Nair",
+    "Department Name": "Pediatrics",
+    "Appointment Date": "2026-12-10",
+    "Appointment time": "11:15 AM",
+    "Mobile Number": "9811223344",
+    "Appointment Status": "Checked In",
+    "Status": "Checked In"
+  },
+  {
+    "id": 4,
+    "Appointment Id": 104,
+    "Patient Name": "Sneha Joshi",
+    "Doctor Name": "Dr. Priya Menon",
+    "Department Name": "Dermatology",
+    "Appointment Date": "2026-12-10",
+    "Appointment time": "12:00 PM",
+    "Mobile Number": "9765432109",
+    "Appointment Status": "Scheduled",
+    "Status": "Scheduled"
+  },
+  {
+    "id": 5,
+    "Appointment Id": 105,
+    "Patient Name": "Arjun Nair",
+    "Doctor Name": "Dr. Aisha Sharma",
+    "Department Name": "Cardiology",
+    "Appointment Date": "2026-12-10",
+    "Appointment time": "02:30 PM",
+    "Mobile Number": "9900112233",
+    "Appointment Status": "Scheduled",
+    "Status": "Scheduled"
+  }
+]

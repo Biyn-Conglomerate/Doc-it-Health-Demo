@@ -1,0 +1,227 @@
+{
+  "organizations": [
+    {
+      "id": 1,
+      "Organization Code": "ORG-001",
+      "Organization Name": "Biyn Healthcare Group",
+      "organizationCode": "ORG-001",
+      "organizationName": "Biyn Healthcare Group",
+      "Address": "MG Road, Pune, Maharashtra",
+      "Email": "info@DocItHealth.demo",
+      "Contact No": "020-26123456",
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 2,
+      "Organization Code": "ORG-002",
+      "Organization Name": "DocItHealth Clinics Network",
+      "organizationCode": "ORG-002",
+      "organizationName": "DocItHealth Clinics Network",
+      "Address": "Koregaon Park, Pune, Maharashtra",
+      "Email": "clinics@DocItHealth.demo",
+      "Contact No": "020-26129999",
+      "Active Status": true,
+      "active": true
+    }
+  ],
+  "units": [
+    {
+      "id": 1,
+      "Unit Code": "UNT-001",
+      "Unit Name": "DocItHealth Main Hospital",
+      "unitCode": "UNT-001",
+      "unitName": "DocItHealth Main Hospital",
+      "Organization": "Biyn Healthcare Group",
+      "Address": "Shivajinagar, Pune",
+      "Contact No": "020-25551001",
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 2,
+      "Unit Code": "UNT-002",
+      "Unit Name": "DocItHealth City Clinic",
+      "unitCode": "UNT-002",
+      "unitName": "DocItHealth City Clinic",
+      "Organization": "DocItHealth Clinics Network",
+      "Address": "Baner Road, Pune",
+      "Contact No": "020-25551002",
+      "Active Status": true,
+      "active": true
+    }
+  ],
+  "departments": [
+    {
+      "id": 1,
+      "Department Code": "DEPT-CARD",
+      "Department Name": "Cardiology",
+      "departmentCode": "DEPT-CARD",
+      "departmentName": "Cardiology",
+      "Unit": "DocItHealth Main Hospital",
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 2,
+      "Department Code": "DEPT-ORTH",
+      "Department Name": "Orthopedics",
+      "departmentCode": "DEPT-ORTH",
+      "departmentName": "Orthopedics",
+      "Unit": "DocItHealth Main Hospital",
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 3,
+      "Department Code": "DEPT-PED",
+      "Department Name": "Pediatrics",
+      "departmentCode": "DEPT-PED",
+      "departmentName": "Pediatrics",
+      "Unit": "DocItHealth Main Hospital",
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 4,
+      "Department Code": "DEPT-GM",
+      "Department Name": "General Medicine",
+      "departmentCode": "DEPT-GM",
+      "departmentName": "General Medicine",
+      "Unit": "DocItHealth Main Hospital",
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 5,
+      "Department Code": "DEPT-DERM",
+      "Department Name": "Dermatology",
+      "departmentCode": "DEPT-DERM",
+      "departmentName": "Dermatology",
+      "Unit": "DocItHealth City Clinic",
+      "Active Status": true,
+      "active": true
+    }
+  ],
+  "subdepartments": [
+    {
+      "id": 1,
+      "Sub Department Code": "SUB-IC",
+      "Sub Department Name": "Interventional Cardiology",
+      "subDepartmentCode": "SUB-IC",
+      "subDepartmentName": "Interventional Cardiology",
+      "Department": "Cardiology",
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 2,
+      "Sub Department Code": "SUB-JR",
+      "Sub Department Name": "Joint Replacement",
+      "subDepartmentCode": "SUB-JR",
+      "subDepartmentName": "Joint Replacement",
+      "Department": "Orthopedics",
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 3,
+      "Sub Department Code": "SUB-NEO",
+      "Sub Department Name": "Neonatology",
+      "subDepartmentCode": "SUB-NEO",
+      "subDepartmentName": "Neonatology",
+      "Department": "Pediatrics",
+      "Active Status": true,
+      "active": true
+    }
+  ],
+  "blocks": [
+    {
+      "id": 1,
+      "Block Code": "BLK-A",
+      "Block Name": "Block A (Main Wing)",
+      "blockCode": "BLK-A",
+      "blockName": "Block A (Main Wing)",
+      "Unit": "DocItHealth Main Hospital",
+      "unitId": 1,
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 2,
+      "Block Code": "BLK-B",
+      "Block Name": "Block B (Surgical Wing)",
+      "blockCode": "BLK-B",
+      "blockName": "Block B (Surgical Wing)",
+      "Unit": "DocItHealth Main Hospital",
+      "unitId": 1,
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 3,
+      "Block Code": "BLK-C",
+      "Block Name": "Block C (Outpatient Annex)",
+      "blockCode": "BLK-C",
+      "blockName": "Block C (Outpatient Annex)",
+      "Unit": "DocItHealth City Clinic",
+      "unitId": 2,
+      "Active Status": true,
+      "active": true
+    }
+  ],
+  "floors": [
+    {
+      "id": 1,
+      "Floor Code": "FL-1",
+      "Floor Name": "1st Floor (ICU)",
+      "floorCode": "FL-1",
+      "floorName": "1st Floor (ICU)",
+      "Block": "Block A (Main Wing)",
+      "Unit": "DocItHealth Main Hospital",
+      "unitId": 1,
+      "blockId": 1,
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 2,
+      "Floor Code": "FL-2",
+      "Floor Name": "2nd Floor (General Wards)",
+      "floorCode": "FL-2",
+      "floorName": "2nd Floor (General Wards)",
+      "Block": "Block A (Main Wing)",
+      "Unit": "DocItHealth Main Hospital",
+      "unitId": 1,
+      "blockId": 1,
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 3,
+      "Floor Code": "FL-3",
+      "Floor Name": "3rd Floor (Semi-Private)",
+      "floorCode": "FL-3",
+      "floorName": "3rd Floor (Semi-Private)",
+      "Block": "Block B (Surgical Wing)",
+      "Unit": "DocItHealth Main Hospital",
+      "unitId": 1,
+      "blockId": 2,
+      "Active Status": true,
+      "active": true
+    },
+    {
+      "id": 4,
+      "Floor Code": "FL-4",
+      "Floor Name": "4th Floor (Private Suites)",
+      "floorCode": "FL-4",
+      "floorName": "4th Floor (Private Suites)",
+      "Block": "Block B (Surgical Wing)",
+      "Unit": "DocItHealth Main Hospital",
+      "unitId": 1,
+      "blockId": 2,
+      "Active Status": true,
+      "active": true
+    }
+  ]
+}
