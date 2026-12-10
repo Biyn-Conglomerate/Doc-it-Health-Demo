@@ -1,6 +1,6 @@
-# DocItHealth — Hospital Management System (HMS)
+# HealthAPP — Hospital Management System (HMS)
 
-**DocItHealth** is a full-stack Hospital Management System designed to streamline clinical, administrative, and financial operations across outpatient (OPD), inpatient (IPD), appointments, electronic medical records (EMR), billing, master configuration, and reporting workflows.
+**HealthAPP** is a full-stack Hospital Management System designed to streamline clinical, administrative, and financial operations across outpatient (OPD), inpatient (IPD), appointments, electronic medical records (EMR), billing, master configuration, and reporting workflows.
 
 This repository includes:
 - **`Frontend/`** — React 18 + Material UI + Tailwind CSS + Redux Toolkit + React Query application (Webpack 5).
@@ -27,8 +27,8 @@ This repository includes:
 
 ```mermaid
 flowchart LR
-    Browser["Browser (http://localhost:7070)"] --> FE["DocItHealth Frontend (React 18 + Webpack 5)"]
-    FE -->|"REST API (Axios)"| API["DocItHealth FastAPI Backend (http://localhost:8090)"]
+    Browser["Browser (http://localhost:7070)"] --> FE["HealthAPP Frontend (React 18 + Webpack 5)"]
+    FE -->|"REST API (Axios)"| API["HealthAPP FastAPI Backend (http://localhost:8090)"]
     API --> R1["/api/user-service (Auth, Roles, Menu, Dashboard)"]
     API --> R2["/masters (Organization, Area, Clinical, Billing, OT, LIMS)"]
     API --> R3["/opd (Patients, Visits, Appointments, EMR)"]
@@ -143,7 +143,7 @@ npm start
 
 ## Live Demo Playbook (Step-by-Step Guide)
 
-Use this walkthrough as your live reference when demonstrating **DocItHealth**.
+Use this walkthrough as your live reference when demonstrating **HealthAPP**.
 
 ### 1. Login & Executive Dashboard (`/`)
 - **Action**: Log in as `admin` / `admin123`.
