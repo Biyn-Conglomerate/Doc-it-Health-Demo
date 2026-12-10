@@ -13,6 +13,9 @@ module.exports = (env, argv) => {
 
     output: {
       publicPath: "/",
+      filename: isDev ? "[name].js" : "[name].[contenthash:8].js",
+      chunkFilename: isDev ? "[name].chunk.js" : "[name].[contenthash:8].chunk.js",
+      clean: !isDev,
     },
 
     resolve: {
@@ -25,7 +28,12 @@ module.exports = (env, argv) => {
           removeEmptyChunks: false,
           splitChunks: false,
         }
-      : undefined,
+      : {
+          splitChunks: {
+            chunks: "all",
+          },
+          runtimeChunk: "single",
+        },
 
     devServer: {
       port: 7070,

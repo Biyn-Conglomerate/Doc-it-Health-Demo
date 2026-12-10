@@ -47,13 +47,13 @@ import {
 } from "react-router-dom";
 import DashboardPage from "../DashboardPage";
 import GlobalSearchBar from "./GlobalSearchBar";
-import PatientRegistrationForm from "../../OPD/components/Patient Registration Form/PatientRegistrationForm";
-import QuickRegistrationForm from "../../OPD/components/Quick Registration/QuickRegistrationForm";
-import RegisterPatientList from "../../OPD/components/Patient List/RegisterPatientList";
-import VisitPatientList from "../../OPD/components/Patient List/VisitPatientList";
-import AppointmentPage from "../../OPD/components/AppointmentPage/AppointmentPage";
-import AppointmentList from "../../OPD/components/AppointmentList/AppointmentList";
-import EMR from "../../OPD/components/emr/EMR";
+const PatientRegistrationForm = React.lazy(() => import("../../OPD/components/Patient Registration Form/PatientRegistrationForm"));
+const QuickRegistrationForm = React.lazy(() => import("../../OPD/components/Quick Registration/QuickRegistrationForm"));
+const RegisterPatientList = React.lazy(() => import("../../OPD/components/Patient List/RegisterPatientList"));
+const VisitPatientList = React.lazy(() => import("../../OPD/components/Patient List/VisitPatientList"));
+const AppointmentPage = React.lazy(() => import("../../OPD/components/AppointmentPage/AppointmentPage"));
+const AppointmentList = React.lazy(() => import("../../OPD/components/AppointmentList/AppointmentList"));
+const EMR = React.lazy(() => import("../../OPD/components/emr/EMR"));
 import { useEffect } from "react";
 import {
   getGlobalSearchOption,
@@ -64,175 +64,175 @@ import Login from "../../LoginComponent/Login/Login";
 import { logoutservice } from "../../LoginComponent/services/loginServices";
 import { baseUrl } from "../http-common";
 
-import OPDBill from "../../Billing/Components/OpdBill/OPDBill";
-import Country from "../../master/components/area/Country";
-import State from "../../master/components/area/State";
-import District from "../../master/components/area/District";
-import Taluka from "../../master/components/area/Taluka";
-import City from "../../master/components/area/City";
-import Pincode from "../../master/components/area/Pincode";
-import Area from "../../master/components/area/Area";
+const OPDBill = React.lazy(() => import("../../Billing/Components/OpdBill/OPDBill"));
+const Country = React.lazy(() => import("../../master/components/area/Country"));
+const State = React.lazy(() => import("../../master/components/area/State"));
+const District = React.lazy(() => import("../../master/components/area/District"));
+const Taluka = React.lazy(() => import("../../master/components/area/Taluka"));
+const City = React.lazy(() => import("../../master/components/area/City"));
+const Pincode = React.lazy(() => import("../../master/components/area/Pincode"));
+const Area = React.lazy(() => import("../../master/components/area/Area"));
 
-import Organization from "../../master/components/organization/Organization";
-import Unit from "../../master/components/organization/Unit";
+const Organization = React.lazy(() => import("../../master/components/organization/Organization"));
+const Unit = React.lazy(() => import("../../master/components/organization/Unit"));
 
-import Department from "../../master/components/organization/Department";
-import SubDepartment from "../../master/components/organization/SubDepartment";
-import Gender from "../../master/components/gender/Gender";
-import IdProofInfo from "../../master/components/idproofinfo/IdProofInfo";
-import PatientCategory from "../../master/components/patientcategory/PatientCategory";
-import TypeOfAppointment from "../../master/components/appointment/TypeOfAppointment";
-import ReferBy from "../../master/components/referral/ReferBy";
-import WeekDay from "../../master/components/scheduling/weekday/WeekDay";
+const Department = React.lazy(() => import("../../master/components/organization/Department"));
+const SubDepartment = React.lazy(() => import("../../master/components/organization/SubDepartment"));
+const Gender = React.lazy(() => import("../../master/components/gender/Gender"));
+const IdProofInfo = React.lazy(() => import("../../master/components/idproofinfo/IdProofInfo"));
+const PatientCategory = React.lazy(() => import("../../master/components/patientcategory/PatientCategory"));
+const TypeOfAppointment = React.lazy(() => import("../../master/components/appointment/TypeOfAppointment"));
+const ReferBy = React.lazy(() => import("../../master/components/referral/ReferBy"));
+const WeekDay = React.lazy(() => import("../../master/components/scheduling/weekday/WeekDay"));
 
 //Add OPD EMR - ICDCode , Instruction , Complaints
-import ICDCode from "../../master/components/opd/icdcode/ICDCode";
-import Complaint from "../../master/components/opd/complaint/Complaint";
-import Instruction from "../../master/components/opd/instruction/Instruction";
-import DoctorAdvice from "../../master/components/opd/doctoradvice/DoctorAdvice";
-import Allergy from "../../master/components/opd/allergy/Allergy";
-import DoseFrequency from "../../master/components/opd/dosefrequency/DoseFrequency";
-import Drug from "../../master/components/pharmacy/drugs/Drug";
-import Symptoms from "../../master/components/opd/symptoms/Symptoms";
-import Vital from "../../master/components/opd/vital/Vital";
-import PatientEngagement from "../../master/components/opd/patientengagement/PatientEngagement";
-import PrescriptionRoute from "../../master/components/opd/route/PrescriptionRoute";
-import ModalityMaster from "../../master/components/lims/radiology/modalitymaster/ModalityMaster";
+const ICDCode = React.lazy(() => import("../../master/components/opd/icdcode/ICDCode"));
+const Complaint = React.lazy(() => import("../../master/components/opd/complaint/Complaint"));
+const Instruction = React.lazy(() => import("../../master/components/opd/instruction/Instruction"));
+const DoctorAdvice = React.lazy(() => import("../../master/components/opd/doctoradvice/DoctorAdvice"));
+const Allergy = React.lazy(() => import("../../master/components/opd/allergy/Allergy"));
+const DoseFrequency = React.lazy(() => import("../../master/components/opd/dosefrequency/DoseFrequency"));
+const Drug = React.lazy(() => import("../../master/components/pharmacy/drugs/Drug"));
+const Symptoms = React.lazy(() => import("../../master/components/opd/symptoms/Symptoms"));
+const Vital = React.lazy(() => import("../../master/components/opd/vital/Vital"));
+const PatientEngagement = React.lazy(() => import("../../master/components/opd/patientengagement/PatientEngagement"));
+const PrescriptionRoute = React.lazy(() => import("../../master/components/opd/route/PrescriptionRoute"));
+const ModalityMaster = React.lazy(() => import("../../master/components/lims/radiology/modalitymaster/ModalityMaster"));
 
-import Cabin from "../../master/components/organization/Cabin";
+const Cabin = React.lazy(() => import("../../master/components/organization/Cabin"));
 
-import Company from "../../master/components/organization/Company";
-import ReferType from "../../master/components/referral/ReferType";
-import AppointmentBookingSource from "../../master/components/appointment/AppointmentBookingSource";
+const Company = React.lazy(() => import("../../master/components/organization/Company"));
+const ReferType = React.lazy(() => import("../../master/components/referral/ReferType"));
+const AppointmentBookingSource = React.lazy(() => import("../../master/components/appointment/AppointmentBookingSource"));
 
-import EmergencyPatient from "../../OPD/components/emergency/EmergencyPatient";
-import Emergency from "../../emergency/Emergency";
+const EmergencyPatient = React.lazy(() => import("../../OPD/components/emergency/EmergencyPatient"));
+const Emergency = React.lazy(() => import("../../emergency/Emergency"));
 
-import PatientPrefix from "../../master/components/prefix/Prefix";
-import EmployeeType from "../../master/components/usermanagement/employees/employeetype/EmployeeType";
+const PatientPrefix = React.lazy(() => import("../../master/components/prefix/Prefix"));
+const EmployeeType = React.lazy(() => import("../../master/components/usermanagement/employees/employeetype/EmployeeType"));
 
 //import billing
-import Payment from "../../master/components/billing/paymenttype/Payment";
-import Tariff from "../../master/components/billing/tariff/Tariff";
-import Group from "../../master/components/billing/group/Group";
-import SubGroup from "../../master/components/billing/subgroup/SubGroup";
-import DiscountDetails from "../../master/components/billing/discountdetails/DiscountDetails";
+const Payment = React.lazy(() => import("../../master/components/billing/paymenttype/Payment"));
+const Tariff = React.lazy(() => import("../../master/components/billing/tariff/Tariff"));
+const Group = React.lazy(() => import("../../master/components/billing/group/Group"));
+const SubGroup = React.lazy(() => import("../../master/components/billing/subgroup/SubGroup"));
+const DiscountDetails = React.lazy(() => import("../../master/components/billing/discountdetails/DiscountDetails"));
 import Breadcrumbs from "./Breadcrumbs";
 import { useDispatch, useSelector } from "react-redux";
 
 import { logout } from "../../authentication/slices/auth";
 import EventBus from "../../authentication/EventBus";
-import Class from "../../master/components/billing/class/Class";
+const Class = React.lazy(() => import("../../master/components/billing/class/Class"));
 
 // import Service Master
-import ServiceCreation from "../../master/components/billing/service/components/serviceCreation/ServiceCreation";
-import ServiceListing from "../../master/components/billing/service/components/serviceListing/ServiceListings";
+const ServiceCreation = React.lazy(() => import("../../master/components/billing/service/components/serviceCreation/ServiceCreation"));
+const ServiceListing = React.lazy(() => import("../../master/components/billing/service/components/serviceListing/ServiceListings"));
 
-import EmployeeMaster from "../../master/components/usermanagement/employees/employeemaster/EmployeeMaster";
-import EmployeeList from "../../master/components/usermanagement/employees/employeelist/EmployeeList";
+const EmployeeMaster = React.lazy(() => import("../../master/components/usermanagement/employees/employeemaster/EmployeeMaster"));
+const EmployeeList = React.lazy(() => import("../../master/components/usermanagement/employees/employeelist/EmployeeList"));
 
-import AssignFunctionality from "../../master/components/usermanagement/assignfunctionality/AssignFunctionality";
-import AssignFunctionalityCards from "../../master/components/usermanagement/assignfunctionality/AssignFunctionalityCards";
-import Block from "../../master/components/organization/infrastructure/components/block/Block";
-import Floor from "../../master/components/organization/infrastructure/components/floor/Floor";
-import DischargeType from "../../master/components/organization/infrastructure/components/dischargeType/DischargeType";
-import Ward from "../../master/components/organization/infrastructure/components/ward/Ward";
-import Room from "../../master/components/organization/infrastructure/components/room/Room";
+const AssignFunctionality = React.lazy(() => import("../../master/components/usermanagement/assignfunctionality/AssignFunctionality"));
+const AssignFunctionalityCards = React.lazy(() => import("../../master/components/usermanagement/assignfunctionality/AssignFunctionalityCards"));
+const Block = React.lazy(() => import("../../master/components/organization/infrastructure/components/block/Block"));
+const Floor = React.lazy(() => import("../../master/components/organization/infrastructure/components/floor/Floor"));
+const DischargeType = React.lazy(() => import("../../master/components/organization/infrastructure/components/dischargeType/DischargeType"));
+const Ward = React.lazy(() => import("../../master/components/organization/infrastructure/components/ward/Ward"));
+const Room = React.lazy(() => import("../../master/components/organization/infrastructure/components/room/Room"));
 
-import Refund from "../../Billing/Components/refund/Refund";
-import PatientAdvance from "../../Billing/Components/patientAdvance/PatientAdvance";
+const Refund = React.lazy(() => import("../../Billing/Components/refund/Refund"));
+const PatientAdvance = React.lazy(() => import("../../Billing/Components/patientAdvance/PatientAdvance"));
 
-import Bed from "../../master/components/organization/infrastructure/components/bed/Bed";
+const Bed = React.lazy(() => import("../../master/components/organization/infrastructure/components/bed/Bed"));
 
-import Scheduling from "../../master/components/scheduling/Scheduling";
-import ScheduleListing from "../../master/components/scheduling/ScheduleListing";
+const Scheduling = React.lazy(() => import("../../master/components/scheduling/Scheduling"));
+const ScheduleListing = React.lazy(() => import("../../master/components/scheduling/ScheduleListing"));
 
 // import AdmissionList from "../../IPD/components/admissionList/AdmissionList";
 // import AdmissionTabs from "../../IPD/components/admissonForm/AdmissionTabs";
 
-import RadioTemplate from "../../master/components/lims/radiology/RadioTemplate";
-import Role from "../../master/components/usermanagement/roles/Role";
-import Users from "../../master/components/usermanagement/employees/users/Users";
-import IPDCharge from "../../Billing/Components/ipdCharges/IPDCharge";
+const RadioTemplate = React.lazy(() => import("../../master/components/lims/radiology/RadioTemplate"));
+const Role = React.lazy(() => import("../../master/components/usermanagement/roles/Role"));
+const Users = React.lazy(() => import("../../master/components/usermanagement/employees/users/Users"));
+const IPDCharge = React.lazy(() => import("../../Billing/Components/ipdCharges/IPDCharge"));
 // import PatientTransfer from "../../IPD/components/patienttransfer/PatientTransfer";
-import PaymentSettlement from "../../Billing/Components/paymentsettelment/PaymentSettlement";
-import CompanySettlement from "../../Billing/Components/companysettelment/CompanySettelment";
-import InvestigationPrint from "../../reportPrints/emr/investigationPrint/InvestigationPrint";
-import PrescriptionPrint from "../../reportPrints/emr/priscriptionPrint/PrescriptionPrint";
-import Category from "../../master/components/lims/pathology/category/Category";
-import Parameter from "../../master/components/lims/pathology/parameter/Parameter";
-import ParameterUnit from "../../master/components/lims/pathology/parameterUnit/ParameterUnit";
-import Template from "../../master/components/lims/pathology/template/Template";
-import Antibiotic from "../../master/components/lims/pathology/antibiotic/Antibiotic";
-import PathologistList from "../../master/components/lims/pathology/pathologistList/PathologistList";
-import Machine from "../../master/components/lims/pathology/machine/Machine";
-import OTTable from "../../master/components/operationtheater/ottable/OTTable";
-import Anesthesia from "../../master/components/operationtheater/anesthesia/Anesthesia";
+const PaymentSettlement = React.lazy(() => import("../../Billing/Components/paymentsettelment/PaymentSettlement"));
+const CompanySettlement = React.lazy(() => import("../../Billing/Components/companysettelment/CompanySettelment"));
+const InvestigationPrint = React.lazy(() => import("../../reportPrints/emr/investigationPrint/InvestigationPrint"));
+const PrescriptionPrint = React.lazy(() => import("../../reportPrints/emr/priscriptionPrint/PrescriptionPrint"));
+const Category = React.lazy(() => import("../../master/components/lims/pathology/category/Category"));
+const Parameter = React.lazy(() => import("../../master/components/lims/pathology/parameter/Parameter"));
+const ParameterUnit = React.lazy(() => import("../../master/components/lims/pathology/parameterUnit/ParameterUnit"));
+const Template = React.lazy(() => import("../../master/components/lims/pathology/template/Template"));
+const Antibiotic = React.lazy(() => import("../../master/components/lims/pathology/antibiotic/Antibiotic"));
+const PathologistList = React.lazy(() => import("../../master/components/lims/pathology/pathologistList/PathologistList"));
+const Machine = React.lazy(() => import("../../master/components/lims/pathology/machine/Machine"));
+const OTTable = React.lazy(() => import("../../master/components/operationtheater/ottable/OTTable"));
+const Anesthesia = React.lazy(() => import("../../master/components/operationtheater/anesthesia/Anesthesia"));
 // import Consent from "../../master/components/operationtheater/consent/Consent";
-import OperationStatus from "../../master/components/operationtheater/operationstatus/OperationStatus";
-import OtTheater from "../../master/components/operationtheater/ottheater/OtTheater";
-import PostOperativeInstruction from "../../master/components/operationtheater/postoperativeinstruction/PostOperativeInstruction";
-import PreOperativeInstruction from "../../master/components/operationtheater/preoperativeinstruction/PreOperativeInstruction";
-import ProcedureType from "../../master/components/operationtheater/proceduretype/ProcedureType";
-import MachineParameter from "../../master/components/lims/pathology/machineParameter/MachineParameter";
-import Organism from "../../master/components/lims/pathology/organism/Organism";
-import TestDetails from "../../master/components/lims/pathology/testDetails.js/TestDetails";
-import TestCreation from "../../master/components/lims/radiology/testCreation/TestCreation";
-import PathologyProfile from "../../master/components/lims/pathology/pathologyProfile/PathologyProfile";
-import PathologyMachineParameterLinking from "../../master/components/lims/pathology/machineParameterLinking/PathologyMachineParameterLinking";
+const OperationStatus = React.lazy(() => import("../../master/components/operationtheater/operationstatus/OperationStatus"));
+const OtTheater = React.lazy(() => import("../../master/components/operationtheater/ottheater/OtTheater"));
+const PostOperativeInstruction = React.lazy(() => import("../../master/components/operationtheater/postoperativeinstruction/PostOperativeInstruction"));
+const PreOperativeInstruction = React.lazy(() => import("../../master/components/operationtheater/preoperativeinstruction/PreOperativeInstruction"));
+const ProcedureType = React.lazy(() => import("../../master/components/operationtheater/proceduretype/ProcedureType"));
+const MachineParameter = React.lazy(() => import("../../master/components/lims/pathology/machineParameter/MachineParameter"));
+const Organism = React.lazy(() => import("../../master/components/lims/pathology/organism/Organism"));
+const TestDetails = React.lazy(() => import("../../master/components/lims/pathology/testDetails.js/TestDetails"));
+const TestCreation = React.lazy(() => import("../../master/components/lims/radiology/testCreation/TestCreation"));
+const PathologyProfile = React.lazy(() => import("../../master/components/lims/pathology/pathologyProfile/PathologyProfile"));
+const PathologyMachineParameterLinking = React.lazy(() => import("../../master/components/lims/pathology/machineParameterLinking/PathologyMachineParameterLinking"));
 // import PatientDischargeCancel from "../../IPD/components/patientDischargeCancel/PatientDischargeCancel";
-import DoctorListing from "../../master/components/scheduling/DoctorListing";
-import ClinicalCareChart from "../../IPD/nursing/clinicalcarechart/ClinicalCareChart";
-import DrugAdministrationChart from "../../IPD/nursing/drugAdministrationChart/DrugAdministrationChart";
-import BedAllocation from "../../IPD/components/bedallowcation/BedAllocation";
-import BedAllowModal from "../../IPD/components/bedallowcation/BedAllowModal";
+const DoctorListing = React.lazy(() => import("../../master/components/scheduling/DoctorListing"));
+const ClinicalCareChart = React.lazy(() => import("../../IPD/nursing/clinicalcarechart/ClinicalCareChart"));
+const DrugAdministrationChart = React.lazy(() => import("../../IPD/nursing/drugAdministrationChart/DrugAdministrationChart"));
+const BedAllocation = React.lazy(() => import("../../IPD/components/bedallowcation/BedAllocation"));
+const BedAllowModal = React.lazy(() => import("../../IPD/components/bedallowcation/BedAllowModal"));
 // import BedAllocationCards from "../../IPD/components/bedSelectionsCards/BedAllocationCards";
 // import TestDetails from "../../LIMS/Pathology/components/testDetails.js/TestDetails";
-import WorkOrder from "../../LIMS/Pathology/components/workOrderGeneration/WorkOrder";
-import SampleCollection from "../../LIMS/Pathology/components/sampleCollection/SampleCollection";
-import WorkOrderView from "../../LIMS/Pathology/components/workOrderView/WorkOrderView";
-import WorkOrderViewRad from "../../LIMS/Radiology/components/workOrderView/WorkOrderView";
-import ReportDetails from "../../LIMS/Pathology/components/reportDetails/ReportDetails";
-import WorkOrderStatus from "../../LIMS/Pathology/components/workOrderStatus/WorkOrderStatus";
-import AdmissionForm from "../../IPD/components/admission/admissionform/AdmissionForm";
-import AdmissionList from "../../IPD/components/admission/admissionlist/AdmissionList";
-import BedTransfer from "../../IPD/components/bedtransfer/BedTransfer";
+const WorkOrder = React.lazy(() => import("../../LIMS/Pathology/components/workOrderGeneration/WorkOrder"));
+const SampleCollection = React.lazy(() => import("../../LIMS/Pathology/components/sampleCollection/SampleCollection"));
+const WorkOrderView = React.lazy(() => import("../../LIMS/Pathology/components/workOrderView/WorkOrderView"));
+const WorkOrderViewRad = React.lazy(() => import("../../LIMS/Radiology/components/workOrderView/WorkOrderView"));
+const ReportDetails = React.lazy(() => import("../../LIMS/Pathology/components/reportDetails/ReportDetails"));
+const WorkOrderStatus = React.lazy(() => import("../../LIMS/Pathology/components/workOrderStatus/WorkOrderStatus"));
+const AdmissionForm = React.lazy(() => import("../../IPD/components/admission/admissionform/AdmissionForm"));
+const AdmissionList = React.lazy(() => import("../../IPD/components/admission/admissionlist/AdmissionList"));
+const BedTransfer = React.lazy(() => import("../../IPD/components/bedtransfer/BedTransfer"));
 import PageNotFound from "../pageUnavailable/PageNotFound";
 import LoadingSpinner from "../../Common Components/loadingspinner/loadingSpinner";
-import ServicesRateMatrix from "../../master/components/billing/service/ot/ServiceRateMatrix";
-import Reports from "../../Reports/Reports";
-import PharmacySales from "../../pharmacy/counterCell/CounterSales";
-import OTBooking from "../../IPD/OT/OTBooking/OTBooking";
+const ServicesRateMatrix = React.lazy(() => import("../../master/components/billing/service/ot/ServiceRateMatrix"));
+const Reports = React.lazy(() => import("../../Reports/Reports"));
+const PharmacySales = React.lazy(() => import("../../pharmacy/counterCell/CounterSales"));
+const OTBooking = React.lazy(() => import("../../IPD/OT/OTBooking/OTBooking"));
 //Import Inventory
-import PurchaseEnquiry from "../../Inventory/Components/PurchaseEnquiry/PurchaseEnquiry";
-import PurchaseQuotation from "../../Inventory/Components/PurchaseQuotation/PurchaseQuotation";
+const PurchaseEnquiry = React.lazy(() => import("../../Inventory/Components/PurchaseEnquiry/PurchaseEnquiry"));
+const PurchaseQuotation = React.lazy(() => import("../../Inventory/Components/PurchaseQuotation/PurchaseQuotation"));
 // import OTSchedualing from "../../OT/OTSchedualing";
-import PurchasOrder from "../../Inventory/Components/purchasorder/PurchasOrder";
-import IncomeReports from "../../Reports/IncomeReports";
-import BillCancellation from "../../Billing/Components/BillCancellation/BillCancellation";
-import RefundPage from "../../Billing/Components/RefundPage/RefundPage";
-import BillSettlement from "../../Billing/Components/BillSettlement/BillSettlement";
-import StoreIndent from "../../Inventory/Components/storeIndent/StoreIndent";
-import OTConsent from "../../IPD/OT/otconsent/OTConsent";
-import IssueReturnIndent from "../../Inventory/Components/requisition/IssueReturnIndent";
-import OTBookingList from "../../IPD/OT/OTListing/components/OTBookingList";
+const PurchasOrder = React.lazy(() => import("../../Inventory/Components/purchasorder/PurchasOrder"));
+const IncomeReports = React.lazy(() => import("../../Reports/IncomeReports"));
+const BillCancellation = React.lazy(() => import("../../Billing/Components/BillCancellation/BillCancellation"));
+const RefundPage = React.lazy(() => import("../../Billing/Components/RefundPage/RefundPage"));
+const BillSettlement = React.lazy(() => import("../../Billing/Components/BillSettlement/BillSettlement"));
+const StoreIndent = React.lazy(() => import("../../Inventory/Components/storeIndent/StoreIndent"));
+const OTConsent = React.lazy(() => import("../../IPD/OT/otconsent/OTConsent"));
+const IssueReturnIndent = React.lazy(() => import("../../Inventory/Components/requisition/IssueReturnIndent"));
+const OTBookingList = React.lazy(() => import("../../IPD/OT/OTListing/components/OTBookingList"));
 //New Component Import
-import ConsentMaster from "../../master/components/operationtheater/ot/ConsentMaster";
-import InPatientIssue from "../../pharmacy/inpatientissue/InPatientIssue";
+const ConsentMaster = React.lazy(() => import("../../master/components/operationtheater/ot/ConsentMaster"));
+const InPatientIssue = React.lazy(() => import("../../pharmacy/inpatientissue/InPatientIssue"));
 
-import PatientBillInfo from "../../Billing/Components/PatientBillInfo/PatientBillInfo";
-import PackageCreation from "../../master/components/billing/packages/PackageCreation";
-import CategoryRateMatrix from "../../master/components/billing/service/ot/category-rate-matrix/CategoryRateMatrix";
-import IpdEmr from "../../IPD/components/ipdemr/IpdEmr";
-import IPDCharges from "../../IPD/components/ipdCharges/IPDCharges";
-import StockAdjustment from "../../pharmacy/counterCell/StockAdjustment";
-import ExpiryAdjustment from "../../pharmacy/counterCell/ExpiryAdjustment";
-import MrpAdjustment from "../../pharmacy/counterCell/MrpAdjustment";
-import StoreStockMinMax from "../../pharmacy/counterCell/StoreStockMinMax";
+const PatientBillInfo = React.lazy(() => import("../../Billing/Components/PatientBillInfo/PatientBillInfo"));
+const PackageCreation = React.lazy(() => import("../../master/components/billing/packages/PackageCreation"));
+const CategoryRateMatrix = React.lazy(() => import("../../master/components/billing/service/ot/category-rate-matrix/CategoryRateMatrix"));
+const IpdEmr = React.lazy(() => import("../../IPD/components/ipdemr/IpdEmr"));
+const IPDCharges = React.lazy(() => import("../../IPD/components/ipdCharges/IPDCharges"));
+const StockAdjustment = React.lazy(() => import("../../pharmacy/counterCell/StockAdjustment"));
+const ExpiryAdjustment = React.lazy(() => import("../../pharmacy/counterCell/ExpiryAdjustment"));
+const MrpAdjustment = React.lazy(() => import("../../pharmacy/counterCell/MrpAdjustment"));
+const StoreStockMinMax = React.lazy(() => import("../../pharmacy/counterCell/StoreStockMinMax"));
 
 //Import House Keeping
-import WasteBagTransaction from "../../HouseKeeping/Components/WasteBagTransaction";
-import IPDBill from "../../Billing/Components/IPDBill/IPDBill";
+const WasteBagTransaction = React.lazy(() => import("../../HouseKeeping/Components/WasteBagTransaction"));
+const IPDBill = React.lazy(() => import("../../Billing/Components/IPDBill/IPDBill"));
 // const reportsRoutes = [
 //   {
 //     routerLink:'/reports/opd',
@@ -1177,6 +1177,7 @@ export default function Layout() {
                 ) : ( */}
                 <>
                   <Breadcrumbs />
+                  <React.Suspense fallback={<div className="flex justify-center items-center h-64"><LoadingSpinner /></div>}>
                   <Routes>
                     {/* DashboardPage */}
                     {/* <Route exact path="/" element={<Login />} /> */}
@@ -1917,6 +1918,7 @@ export default function Layout() {
                     {/* </Route> */}
                     <Route path="*" element={<PageNotFound />} />
                   </Routes>
+                  </React.Suspense>
                 </>
                 {/* )} */}
               </Box>
